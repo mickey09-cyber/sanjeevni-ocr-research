@@ -1,0 +1,1116 @@
+image_id,model,split,slice,ref,pred,confidence,seconds
+P0001.jpg,tesseract_psm7_whitelist,test,unseen,Nexcital,eer,,0.3437
+P0002.jpg,tesseract_psm7_whitelist,test,unseen,Inderen,Indeve,,0.2726
+P0003.jpg,tesseract_psm7_whitelist,test,seen,Indever,Indeven,,0.2748
+P0004.jpg,tesseract_psm7_whitelist,test,unseen,Losita,Lost,,0.3118
+P0005.jpg,tesseract_psm7_whitelist,test,seen,Rivotril,Roi,,0.321
+P0006.jpg,tesseract_psm7_whitelist,test,seen,Asynta,fllwh,,0.3057
+P0007.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nor,,0.2927
+P0008.jpg,tesseract_psm7_whitelist,test,unseen,Econate,Eton,,0.2909
+P0009.jpg,tesseract_psm7_whitelist,test,unseen,Exeptim,heli,,0.2966
+P0010.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nap,,0.2854
+P0011.jpg,tesseract_psm7_whitelist,test,seen,Kacin,Kattn,,0.2866
+P0012.jpg,tesseract_psm7_whitelist,test,unseen,Lubilay,lable,,0.3026
+P0013.jpg,tesseract_psm7_whitelist,test,unseen,T-Cef,pol,,0.2879
+P0014.jpg,tesseract_psm7_whitelist,test,seen,Algin,pt TA,,0.299
+P0015.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Jyh,,0.3495
+P0016.jpg,tesseract_psm7_whitelist,test,seen,Escilex,sda,,0.4454
+P0017.jpg,tesseract_psm7_whitelist,test,unseen,Traxy 500,hry,,0.3133
+P0018.jpg,tesseract_psm7_whitelist,test,unseen,Setra,demty,,0.3213
+P0019.jpg,tesseract_psm7_whitelist,test,seen,HPR DS,Hops,,0.3374
+P0020.jpg,tesseract_psm7_whitelist,test,unseen,palpitation,pot,,0.3156
+P0021.jpg,tesseract_psm7_whitelist,test,seen,Napa,Cave,,0.2917
+P0022.jpg,tesseract_psm7_whitelist,test,seen,Kacin,put,,0.2919
+P0023.jpg,tesseract_psm7_whitelist,test,seen,Zimax,Nd,,0.3169
+P0024.jpg,tesseract_psm7_whitelist,test,seen,Dexter,de,,0.2874
+P0025.jpg,tesseract_psm7_whitelist,test,unseen,Panied,yar,,0.2819
+P0026.jpg,tesseract_psm7_whitelist,test,unseen,Nimens,Pathe,,0.2871
+P0027.jpg,tesseract_psm7_whitelist,test,unseen,Elija,Nooo,,0.3142
+P0028.jpg,tesseract_psm7_whitelist,test,seen,Comet,fly,,0.2874
+P0029.jpg,tesseract_psm7_whitelist,test,unseen,bengel,timp,,0.2635
+P0030.jpg,tesseract_psm7_whitelist,test,unseen,Relvis,bua,,0.2414
+P0031.jpg,tesseract_psm7_whitelist,test,unseen,Medroxy,tus,,0.2712
+P0032.jpg,tesseract_psm7_whitelist,test,unseen,myosit,na,,0.3232
+P0033.jpg,tesseract_psm7_whitelist,test,seen,Furocef,ri,,0.2927
+P0034.jpg,tesseract_psm7_whitelist,test,unseen,Torat,forocd,,0.285
+P0035.jpg,tesseract_psm7_whitelist,test,unseen,Dextal,Tonnt,,0.2767
+P0036.jpg,tesseract_psm7_whitelist,test,seen,Thyrox,Dove,,0.2977
+P0037.jpg,tesseract_psm7_whitelist,test,unseen,Voligel,Lyla,,0.2832
+P0038.jpg,tesseract_psm7_whitelist,test,unseen,Sandin,pul,,0.2663
+P0039.jpg,tesseract_psm7_whitelist,test,seen,Paloxi,Sardin,,0.2945
+P0040.jpg,tesseract_psm7_whitelist,test,seen,Domin,Plo,,0.2439
+P0041.jpg,tesseract_psm7_whitelist,test,seen,Sergel,Domin,,0.3073
+P0042.jpg,tesseract_psm7_whitelist,test,seen,HPR DS,bend,,0.2876
+P0043.jpg,tesseract_psm7_whitelist,test,unseen,Nitrofur,oins,,0.2972
+P0044.jpg,tesseract_psm7_whitelist,test,seen,Doxycap,sie,,0.3001
+P0045.jpg,tesseract_psm7_whitelist,test,unseen,???,Dona,,0.3378
+P0046.jpg,tesseract_psm7_whitelist,test,seen,Omep,Xp4,,0.2837
+P0047.jpg,tesseract_psm7_whitelist,test,seen,Doxycap,tn,,0.2545
+P0048.jpg,tesseract_psm7_whitelist,test,unseen,Robac,yout,,0.2471
+P0049.jpg,tesseract_psm7_whitelist,test,seen,Omep,pol,,0.2574
+P0050.jpg,tesseract_psm7_whitelist,test,seen,CORTAN,pmep,,0.2749
+P0051.jpg,tesseract_psm7_whitelist,test,seen,VASCO,Chin,,0.2571
+P0052.jpg,tesseract_psm7_whitelist,test,unseen,Losectil,Vasc,,0.2699
+P0053.jpg,tesseract_psm7_whitelist,test,seen,Paloxi,Lidder,,0.2974
+P0054.jpg,tesseract_psm7_whitelist,test,unseen,Precabil,il an,,0.2874
+P0055.jpg,tesseract_psm7_whitelist,test,unseen,Fougest,hea,,0.3009
+P0056.jpg,tesseract_psm7_whitelist,test,seen,Omep,ius,,0.3001
+P0057.jpg,tesseract_psm7_whitelist,test,unseen,RUPIN,uit,,0.3071
+P0058.jpg,tesseract_psm7_whitelist,test,seen,FEXO,Ruin,,0.2876
+P0059.jpg,tesseract_psm7_whitelist,test,seen,Omep,FEN,,0.2779
+P0060.jpg,tesseract_psm7_whitelist,test,seen,Maxpro,iu,,0.281
+P0061.jpg,tesseract_psm7_whitelist,test,seen,Sergel,Nerv,,0.2761
+P0062.jpg,tesseract_psm7_whitelist,test,unseen,Disopan,inhas,,0.2878
+P0063.jpg,tesseract_psm7_whitelist,test,seen,Indever,ean,,0.268
+P0064.jpg,tesseract_psm7_whitelist,test,unseen,N-MAX SO,Wy,,0.2544
+P0065.jpg,tesseract_psm7_whitelist,test,seen,Sergel,re,,0.2506
+P0066.jpg,tesseract_psm7_whitelist,test,seen,Domin,Oe,,0.2526
+P0067.jpg,tesseract_psm7_whitelist,test,unseen,Profenid Gel,baal,,0.2653
+P0068.jpg,tesseract_psm7_whitelist,test,unseen,Rudi 120,rnbudoh,,0.2935
+P0069.jpg,tesseract_psm7_whitelist,test,seen,Sergel,Luchhina,,0.2716
+P0070.jpg,tesseract_psm7_whitelist,test,unseen,Indever 10,Galen,,0.273
+P0071.jpg,tesseract_psm7_whitelist,test,seen,Etorix,Jndivn10,,0.2602
+P0072.jpg,tesseract_psm7_whitelist,test,seen,Traxyl,Mr,,0.2703
+P0073.jpg,tesseract_psm7_whitelist,test,unseen,Apeelo,Iary,,0.2895
+P0074.jpg,tesseract_psm7_whitelist,test,seen,myolax,iu,,0.2583
+P0075.jpg,tesseract_psm7_whitelist,test,unseen,Tenocab,lysh,,0.2722
+P0076.jpg,tesseract_psm7_whitelist,test,unseen,Mixit,Ciel,,0.2863
+P0077.jpg,tesseract_psm7_whitelist,test,unseen,Radifil,i,,0.2526
+P0078.jpg,tesseract_psm7_whitelist,test,seen,Nervion,lu,,0.2879
+P0079.jpg,tesseract_psm7_whitelist,test,seen,Povital,el,,0.2474
+P0080.jpg,tesseract_psm7_whitelist,test,seen,Napa,ins,,0.2531
+P0081.jpg,tesseract_psm7_whitelist,test,unseen,Voligel,,,0.2425
+P0082.jpg,tesseract_psm7_whitelist,test,unseen,Apeelo,Apel,,0.2402
+P0083.jpg,tesseract_psm7_whitelist,test,unseen,Radifil,,,0.2656
+P0084.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Vonteab,,0.2488
+P0085.jpg,tesseract_psm7_whitelist,test,seen,Thyrox,Pa,,0.2574
+P0086.jpg,tesseract_psm7_whitelist,test,unseen,Voligel,,,0.257
+P0087.jpg,tesseract_psm7_whitelist,test,seen,Etorix,Chorin,,0.2399
+P0088.jpg,tesseract_psm7_whitelist,test,unseen,Apeelo,Atelo,,0.2445
+P0089.jpg,tesseract_psm7_whitelist,test,seen,myolax,pe,,0.2601
+P0090.jpg,tesseract_psm7_whitelist,test,seen,Nervion,Nervitn,,0.2364
+P0091.jpg,tesseract_psm7_whitelist,test,unseen,Esahil,Cn,,0.2299
+P0092.jpg,tesseract_psm7_whitelist,test,seen,Kinate,int,,0.2307
+P0093.jpg,tesseract_psm7_whitelist,test,unseen,Frulae,Pole,,0.2241
+P0094.jpg,tesseract_psm7_whitelist,test,unseen,Mixit,Mixt,,0.2444
+P0095.jpg,tesseract_psm7_whitelist,test,unseen,Radifil,Ral,,0.251
+P0096.jpg,tesseract_psm7_whitelist,test,seen,Nervion,Nay,,0.2465
+P0097.jpg,tesseract_psm7_whitelist,test,seen,Povital,Fob,,0.2321
+P0098.jpg,tesseract_psm7_whitelist,test,seen,Fylox,blo,,0.2534
+P0099.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Vondeab,,0.2323
+P0100.jpg,tesseract_psm7_whitelist,test,seen,Etorix,tari,,0.2379
+P0101.jpg,tesseract_psm7_whitelist,test,seen,Telmacal,Tivel,,0.244
+P0102.jpg,tesseract_psm7_whitelist,test,seen,Rosu,Rosin,,0.2369
+P0103.jpg,tesseract_psm7_whitelist,test,unseen,Apeelo,hpeele,,0.2353
+P0104.jpg,tesseract_psm7_whitelist,test,seen,Myolax,a,,0.2407
+P0105.jpg,tesseract_psm7_whitelist,test,unseen,Cora DX,ng,,0.2615
+P0106.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,a,,0.2296
+P0107.jpg,tesseract_psm7_whitelist,test,unseen,Duloxen,buloxun,,0.2476
+P0108.jpg,tesseract_psm7_whitelist,test,seen,Fixocard,Fact,,0.2728
+P0109.jpg,tesseract_psm7_whitelist,test,unseen,Pregan,,,0.2341
+P0110.jpg,tesseract_psm7_whitelist,test,seen,Emep,Emep,,0.2476
+P0111.jpg,tesseract_psm7_whitelist,test,unseen,myotax,nye,,0.2747
+P0112.jpg,tesseract_psm7_whitelist,test,seen,Napronex,Wan,,0.2485
+P0113.jpg,tesseract_psm7_whitelist,test,seen,Avloclav,Ac,,0.2433
+P0114.jpg,tesseract_psm7_whitelist,test,unseen,Klobid,,,0.2276
+P0115.jpg,tesseract_psm7_whitelist,test,seen,Montelon,Mink,,0.2544
+P0116.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,onoh,,0.2465
+P0117.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nop,,0.2377
+P0118.jpg,tesseract_psm7_whitelist,test,seen,Esohil,Cd,,0.2789
+P0119.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Ninit,,0.2799
+P0120.jpg,tesseract_psm7_whitelist,test,seen,Kinate,iin,,0.2518
+P0121.jpg,tesseract_psm7_whitelist,test,unseen,Ulfix,Up,,0.2515
+P0122.jpg,tesseract_psm7_whitelist,test,seen,Montelon,Parke,,0.2793
+P0123.jpg,tesseract_psm7_whitelist,test,unseen,Ezylife,,,0.2845
+P0124.jpg,tesseract_psm7_whitelist,test,unseen,TRD Couture,ha id,,0.2415
+P0125.jpg,tesseract_psm7_whitelist,test,seen,Turboclav,Andy,,0.2579
+P0126.jpg,tesseract_psm7_whitelist,test,seen,Esotid,fythd,,0.294
+P0127.jpg,tesseract_psm7_whitelist,test,unseen,Nortum,an,,0.2765
+P0128.jpg,tesseract_psm7_whitelist,test,seen,Rupa,Rup,,0.2763
+P0129.jpg,tesseract_psm7_whitelist,test,seen,Montelon,ia,,0.2454
+P0130.jpg,tesseract_psm7_whitelist,test,seen,Napa one,hth of,,0.2506
+P0131.jpg,tesseract_psm7_whitelist,test,unseen,Apeelo,Aree,,0.2459
+P0132.jpg,tesseract_psm7_whitelist,test,unseen,Prestal,hah,,0.2409
+P0133.jpg,tesseract_psm7_whitelist,test,unseen,Cidex,CS,,0.2621
+P0134.jpg,tesseract_psm7_whitelist,test,seen,Etorix,Chan,,0.2612
+P0135.jpg,tesseract_psm7_whitelist,test,seen,Esohil,Cah,,0.2425
+P0136.jpg,tesseract_psm7_whitelist,test,seen,Napa one,nv,,0.2495
+P0137.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nyic,,0.2392
+P0138.jpg,tesseract_psm7_whitelist,test,seen,Montelon,by Mw,,0.2823
+P0139.jpg,tesseract_psm7_whitelist,test,unseen,Scluprud,Sug,,0.235
+P0140.jpg,tesseract_psm7_whitelist,test,seen,Synogen,bail,,0.2673
+P0141.jpg,tesseract_psm7_whitelist,test,seen,Indever,Tytwe,,0.2416
+P0142.jpg,tesseract_psm7_whitelist,test,seen,Xyflo,,,0.2277
+P0143.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,slay,,0.2737
+P0144.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,,,0.2298
+P0145.jpg,tesseract_psm7_whitelist,test,seen,Xiva,Kivi,,0.2311
+P0146.jpg,tesseract_psm7_whitelist,test,unseen,Tuspel,Ta,,0.2299
+P0147.jpg,tesseract_psm7_whitelist,test,seen,Clavutil,Clnwhl,,0.2468
+P0148.jpg,tesseract_psm7_whitelist,test,unseen,TRD Couture,rela,,0.2653
+P0149.jpg,tesseract_psm7_whitelist,test,unseen,Merthomol,Non,,0.2509
+P0150.jpg,tesseract_psm7_whitelist,test,seen,Synogen,RAN,,0.2454
+P0151.jpg,tesseract_psm7_whitelist,test,unseen,Neurou,Nout,,0.2404
+P0152.jpg,tesseract_psm7_whitelist,test,unseen,Trypt,Wide,,0.2464
+P0153.jpg,tesseract_psm7_whitelist,test,unseen,Tuspel,dl,,0.2642
+P0154.jpg,tesseract_psm7_whitelist,test,unseen,Methox,Mhix,,0.2276
+P0155.jpg,tesseract_psm7_whitelist,test,seen,Follison,Fall,,0.2409
+P0156.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,pulp,,0.2459
+P0157.jpg,tesseract_psm7_whitelist,test,unseen,Trilock 10,Wink,,0.2329
+P0158.jpg,tesseract_psm7_whitelist,test,seen,Rifagut,ii,,0.2308
+P0159.jpg,tesseract_psm7_whitelist,test,unseen,Costan,Lota,,0.2225
+P0160.jpg,tesseract_psm7_whitelist,test,unseen,Levox,Why,,0.2314
+P0161.jpg,tesseract_psm7_whitelist,test,seen,Cortan,thn,,0.2258
+P0162.jpg,tesseract_psm7_whitelist,test,unseen,Limbix,Limb,,0.216
+P0163.jpg,tesseract_psm7_whitelist,test,seen,Indever,Tra,,0.2278
+P0164.jpg,tesseract_psm7_whitelist,test,seen,Xyflo,a,,0.2621
+P0165.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Mera,,0.232
+P0166.jpg,tesseract_psm7_whitelist,test,seen,Beklo,Bex,,0.2348
+P0167.jpg,tesseract_psm7_whitelist,test,unseen,Coragen-D,,,0.2377
+P0168.jpg,tesseract_psm7_whitelist,test,unseen,TRD Coutine,veh,,0.2218
+P0169.jpg,tesseract_psm7_whitelist,test,unseen,prelics CR,nul IK,,0.2286
+P0170.jpg,tesseract_psm7_whitelist,test,seen,Cortan,Corian,,0.2331
+P0171.jpg,tesseract_psm7_whitelist,test,unseen,Trilock 10,Ieee,,0.2302
+P0172.jpg,tesseract_psm7_whitelist,test,unseen,Brezofil,reat,,0.2285
+P0173.jpg,tesseract_psm7_whitelist,test,seen,Dinovo,hus,,0.2726
+P0174.jpg,tesseract_psm7_whitelist,test,unseen,Nexemig,Ph,,0.288
+P0175.jpg,tesseract_psm7_whitelist,test,seen,Elodep 5,Coif,,0.2243
+P0176.jpg,tesseract_psm7_whitelist,test,seen,Rifagut,,,0.2223
+P0177.jpg,tesseract_psm7_whitelist,test,unseen,Itoklav 50,Hokug,,0.2341
+P0178.jpg,tesseract_psm7_whitelist,test,unseen,Coragen-D,Wwe,,0.2383
+P0179.jpg,tesseract_psm7_whitelist,test,seen,Clavutil,Ny ae,,0.2189
+P0180.jpg,tesseract_psm7_whitelist,test,unseen,ALOS,Als,,0.2153
+P0181.jpg,tesseract_psm7_whitelist,test,seen,Cortan,Costa,,0.2342
+P0182.jpg,tesseract_psm7_whitelist,test,unseen,Bilax,Bry,,0.2236
+P0183.jpg,tesseract_psm7_whitelist,test,unseen,Trilock,Tr Wa,,0.2338
+P0184.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,Nut mi,,0.2202
+P0185.jpg,tesseract_psm7_whitelist,test,unseen,ocof,Ke,,0.2185
+P0186.jpg,tesseract_psm7_whitelist,test,seen,Dinovo,Dinovo,,0.2264
+P0187.jpg,tesseract_psm7_whitelist,test,unseen,Nexemig,igs,,0.2293
+P0188.jpg,tesseract_psm7_whitelist,test,unseen,Coragen-D,bh,,0.2227
+P0189.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,ban,,0.2632
+P0190.jpg,tesseract_psm7_whitelist,test,unseen,Rosuva 5,on,,0.2423
+P0191.jpg,tesseract_psm7_whitelist,test,unseen,Termitan,i,,0.2401
+P0192.jpg,tesseract_psm7_whitelist,test,unseen,Limtab,,,0.2096
+P0193.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,huh,,0.2266
+P0194.jpg,tesseract_psm7_whitelist,test,unseen,Limbix,Limb,,0.2296
+P0195.jpg,tesseract_psm7_whitelist,test,unseen,Indever 20,tno,,0.2387
+P0196.jpg,tesseract_psm7_whitelist,test,unseen,Zo.mups 20,ie,,0.245
+P0197.jpg,tesseract_psm7_whitelist,test,unseen,Mervax,Merv,,0.2385
+P0198.jpg,tesseract_psm7_whitelist,test,seen,Beklo,Bevin,,0.2826
+P0199.jpg,tesseract_psm7_whitelist,test,unseen,Coragen-D,Lit,,0.2437
+P0200.jpg,tesseract_psm7_whitelist,test,seen,Clavutil,Clawhl,,0.2232
+P0201.jpg,tesseract_psm7_whitelist,test,unseen,Trilock 10,hike,,0.2435
+P0202.jpg,tesseract_psm7_whitelist,test,unseen,Brezofil 200,Bru wo,,0.2422
+P0203.jpg,tesseract_psm7_whitelist,test,seen,Beklo,Belo,,0.29
+P0204.jpg,tesseract_psm7_whitelist,test,seen,Rifagut,Ri,,0.2764
+P0205.jpg,tesseract_psm7_whitelist,test,unseen,Zo.mups 20,a,,0.2665
+P0206.jpg,tesseract_psm7_whitelist,test,seen,Ecosprin Plus,ai,,0.2664
+P0207.jpg,tesseract_psm7_whitelist,test,unseen,Rosuva 5,Ko,,0.2483
+P0208.jpg,tesseract_psm7_whitelist,test,unseen,Termitan,Jet,,0.2668
+P0209.jpg,tesseract_psm7_whitelist,test,unseen,Limtab,Lata,,0.3164
+P0210.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,ina,,0.2647
+P0211.jpg,tesseract_psm7_whitelist,test,seen,Clavutil,Clavudl,,0.2647
+P0212.jpg,tesseract_psm7_whitelist,test,seen,Zolfin,ao,,0.343
+P0213.jpg,tesseract_psm7_whitelist,test,seen,Beklo,Boxlo,,0.3307
+P0214.jpg,tesseract_psm7_whitelist,test,unseen,Zo.mups 20,ane,,0.342
+P0215.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,hv,,0.2922
+P0216.jpg,tesseract_psm7_whitelist,test,unseen,TRD Coutine,relay,,0.3411
+P0217.jpg,tesseract_psm7_whitelist,test,unseen,Methomol,Neon,,0.2614
+P0218.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,aa,,0.2837
+P0219.jpg,tesseract_psm7_whitelist,test,unseen,Cor algen-D,aa,,0.2655
+P0220.jpg,tesseract_psm7_whitelist,test,seen,DDR 30,Dy30,,0.3498
+P0221.jpg,tesseract_psm7_whitelist,test,seen,Elodep 5,Cep8,,0.5067
+P0222.jpg,tesseract_psm7_whitelist,test,seen,Itokine,Trolue,,0.466
+P0223.jpg,tesseract_psm7_whitelist,test,unseen,Neuming,Me,,0.4472
+P0224.jpg,tesseract_psm7_whitelist,test,seen,Rivotril,Riots,,0.6804
+P0225.jpg,tesseract_psm7_whitelist,test,unseen,Duoblock,Dusbck,,0.5078
+P0226.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,Agra,,0.5071
+P0227.jpg,tesseract_psm7_whitelist,test,seen,Clavutil,Clavupil,,0.5679
+P0228.jpg,tesseract_psm7_whitelist,test,seen,Itokine,Tout,,0.5363
+P0229.jpg,tesseract_psm7_whitelist,test,unseen,Cinaron,Cony,,0.5014
+P0230.jpg,tesseract_psm7_whitelist,test,unseen,Zo.mups 20,oo,,0.4978
+P0231.jpg,tesseract_psm7_whitelist,test,unseen,Atoz,hp,,0.5575
+P0232.jpg,tesseract_psm7_whitelist,test,unseen,Sup. Apelz,i,,0.4901
+P0233.jpg,tesseract_psm7_whitelist,test,unseen,TRD Coutine,WeDCuhy,,0.5165
+P0234.jpg,tesseract_psm7_whitelist,test,seen,Beklo,Belo,,0.4695
+P0235.jpg,tesseract_psm7_whitelist,test,unseen,Coralgue D,iia,,0.5337
+P0236.jpg,tesseract_psm7_whitelist,test,unseen,Zo.mups 20,aw I,,0.5597
+P0237.jpg,tesseract_psm7_whitelist,test,unseen,Ancor 5,hnutS,,0.543
+P0238.jpg,tesseract_psm7_whitelist,test,unseen,Itolcive 80,thf,,0.519
+P0239.jpg,tesseract_psm7_whitelist,test,seen,Zolfin,20 pu,,0.5504
+P0240.jpg,tesseract_psm7_whitelist,test,unseen,Coralgue D,tiv,,0.4949
+P0241.jpg,tesseract_psm7_whitelist,test,unseen,Trilock 10,Wd,,0.5084
+P0242.jpg,tesseract_psm7_whitelist,test,unseen,Zo.mups 20,anu,,0.5005
+P0243.jpg,tesseract_psm7_whitelist,test,unseen,Levox,Lev,,0.5579
+P0244.jpg,tesseract_psm7_whitelist,test,seen,Bilan,Alay,,0.4979
+P0245.jpg,tesseract_psm7_whitelist,test,unseen,Trilock,Trileck,,0.602
+P0246.jpg,tesseract_psm7_whitelist,test,seen,Ambrox,Anibrox,,0.5408
+P0247.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,lat mi,,0.496
+P0248.jpg,tesseract_psm7_whitelist,test,seen,Texit,tent,,0.5084
+P0249.jpg,tesseract_psm7_whitelist,test,unseen,Esomand,Fay,,0.4771
+P0250.jpg,tesseract_psm7_whitelist,test,seen,Rolac,Rolag,,0.5289
+P0251.jpg,tesseract_psm7_whitelist,test,unseen,Max dol,lad,,0.5102
+P0252.jpg,tesseract_psm7_whitelist,test,unseen,Bromen,Dyn,,0.4743
+P0253.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,ra,,0.5211
+P0254.jpg,tesseract_psm7_whitelist,test,seen,Macrobac,Wenil,,0.4753
+P0255.jpg,tesseract_psm7_whitelist,test,unseen,Periodontitis,ul,,0.4779
+P0256.jpg,tesseract_psm7_whitelist,test,seen,clavutil,Clout,,0.4821
+P0257.jpg,tesseract_psm7_whitelist,test,unseen,Esover,Eu,,0.5072
+P0258.jpg,tesseract_psm7_whitelist,test,seen,Rolac,let,,0.5363
+P0259.jpg,tesseract_psm7_whitelist,test,unseen,Lestarin,,,0.4858
+P0260.jpg,tesseract_psm7_whitelist,test,seen,clavutil,Hirt,,0.4894
+P0261.jpg,tesseract_psm7_whitelist,test,seen,Esmax,Pata,,0.51
+P0262.jpg,tesseract_psm7_whitelist,test,seen,Renova,in No,,0.5239
+P0263.jpg,tesseract_psm7_whitelist,test,seen,Maxsulin,it,,0.5178
+P0264.jpg,tesseract_psm7_whitelist,test,unseen,Brezofil,Cra,,0.4942
+P0265.jpg,tesseract_psm7_whitelist,test,unseen,Adovas,Fides,,0.4559
+P0266.jpg,tesseract_psm7_whitelist,test,seen,Monfast,ith,,0.4441
+P0267.jpg,tesseract_psm7_whitelist,test,seen,Texit,exit,,0.4658
+P0268.jpg,tesseract_psm7_whitelist,test,unseen,Esover,Eso,,0.6511
+P0269.jpg,tesseract_psm7_whitelist,test,unseen,Fixcef Plus,atid,,0.4507
+P0270.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,Moh,,0.4849
+P0271.jpg,tesseract_psm7_whitelist,test,seen,Texit,owt,,0.4831
+P0272.jpg,tesseract_psm7_whitelist,test,unseen,Alfix,fiji,,0.51
+P0273.jpg,tesseract_psm7_whitelist,test,seen,Monfast,uy,,0.5038
+P0274.jpg,tesseract_psm7_whitelist,test,unseen,Neopenem,wut,,0.456
+P0275.jpg,tesseract_psm7_whitelist,test,seen,Dexter,ny,,0.4363
+P0276.jpg,tesseract_psm7_whitelist,test,unseen,Emprelina,tot,,0.4468
+P0277.jpg,tesseract_psm7_whitelist,test,seen,Maxsulin,eu,,0.4609
+P0278.jpg,tesseract_psm7_whitelist,test,unseen,Rolip,pul,,0.4405
+P0279.jpg,tesseract_psm7_whitelist,test,seen,Clonapex,twat,,0.4875
+P0280.jpg,tesseract_psm7_whitelist,test,seen,Denvar,fenvor,,0.4633
+P0281.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nexe,,0.4397
+P0282.jpg,tesseract_psm7_whitelist,test,seen,Flux,Fle,,0.4531
+P0283.jpg,tesseract_psm7_whitelist,test,seen,Filmet,net,,0.4644
+P0284.jpg,tesseract_psm7_whitelist,test,unseen,??r??,Tune,,0.479
+P0285.jpg,tesseract_psm7_whitelist,test,unseen,??r??,Tuto,,0.4624
+P0286.jpg,tesseract_psm7_whitelist,test,seen,Fixgut,Figs,,0.4638
+P0287.jpg,tesseract_psm7_whitelist,test,seen,Clonapex,yt,,0.4549
+P0288.jpg,tesseract_psm7_whitelist,test,seen,Ceevit,Peeut,,0.4529
+P0289.jpg,tesseract_psm7_whitelist,test,unseen,Rafino Forte,tlh,,0.4425
+P0290.jpg,tesseract_psm7_whitelist,test,seen,Voltalin,yl,,0.5001
+P0291.jpg,tesseract_psm7_whitelist,test,unseen,BONID,oni,,0.7106
+P0292.jpg,tesseract_psm7_whitelist,test,seen,Avolac,emi,,0.5883
+P0293.jpg,tesseract_psm7_whitelist,test,seen,Xinc B,vung,,0.6652
+P0294.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,Nat,,0.5881
+P0295.jpg,tesseract_psm7_whitelist,test,seen,Texit,efit,,0.5789
+P0296.jpg,tesseract_psm7_whitelist,test,seen,Fixgut,jwner,,0.6864
+P0297.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Next,,0.6361
+P0298.jpg,tesseract_psm7_whitelist,test,unseen,Alc,Kl,,0.6943
+P0299.jpg,tesseract_psm7_whitelist,test,seen,Indo,jan,,0.6196
+P0300.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nee,,0.5963
+P0301.jpg,tesseract_psm7_whitelist,test,unseen,Seko,Sek,,0.9798
+P0302.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nate,,1.2268
+P0303.jpg,tesseract_psm7_whitelist,test,unseen,Zolivox,Aolvg,,0.7824
+P0304.jpg,tesseract_psm7_whitelist,test,seen,Renova,Rentyy,,0.861
+P0305.jpg,tesseract_psm7_whitelist,test,seen,Fixgut,Fim,,0.7645
+P0306.jpg,tesseract_psm7_whitelist,test,seen,Alcet,Alec,,0.6377
+P0307.jpg,tesseract_psm7_whitelist,test,seen,Spilac,Spilae,,0.6284
+P0308.jpg,tesseract_psm7_whitelist,test,seen,Avolac,Aolae,,0.5783
+P0309.jpg,tesseract_psm7_whitelist,test,unseen,Abicon,Aton,,0.6053
+P0310.jpg,tesseract_psm7_whitelist,test,seen,Xyflo,ns,,0.5724
+P0311.jpg,tesseract_psm7_whitelist,test,unseen,Kindial-D,Kadi,,0.5415
+P0312.jpg,tesseract_psm7_whitelist,test,unseen,Hemofir FZ,Meme F,,0.6593
+P0313.jpg,tesseract_psm7_whitelist,test,unseen,Brodin,Brod,,0.5451
+P0314.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,fc,,0.6106
+P0315.jpg,tesseract_psm7_whitelist,test,unseen,Feup,fang,,0.6018
+P0316.jpg,tesseract_psm7_whitelist,test,seen,Ossica,Ossie,,0.5444
+P0317.jpg,tesseract_psm7_whitelist,test,seen,Esohil,CA,,0.5084
+P0318.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Cane,,0.5286
+P0319.jpg,tesseract_psm7_whitelist,test,unseen,mixit,itt,,0.49
+P0320.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,euh,,0.5445
+P0321.jpg,tesseract_psm7_whitelist,test,unseen,Itogut,Tat,,0.5478
+P0322.jpg,tesseract_psm7_whitelist,test,seen,Syrup,ae,,0.5437
+P0323.jpg,tesseract_psm7_whitelist,test,seen,Etorix,OTK,,0.5121
+P0324.jpg,tesseract_psm7_whitelist,test,unseen,Ezytake,ain,,0.5148
+P0325.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Olay,,0.4901
+P0326.jpg,tesseract_psm7_whitelist,test,unseen,Palonron,Palo,,0.4853
+P0327.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Vann,,0.5127
+P0328.jpg,tesseract_psm7_whitelist,test,seen,kinate,kn,,0.497
+P0329.jpg,tesseract_psm7_whitelist,test,unseen,Gintabac,lh,,0.5423
+P0330.jpg,tesseract_psm7_whitelist,test,unseen,Tuspel,Tad,,0.4947
+P0331.jpg,tesseract_psm7_whitelist,test,unseen,Telmocal,Tn,,0.4672
+P0332.jpg,tesseract_psm7_whitelist,test,unseen,mixit,int,,0.4509
+P0333.jpg,tesseract_psm7_whitelist,test,unseen,Rodiflex,il,,0.4709
+P0334.jpg,tesseract_psm7_whitelist,test,unseen,Napxon,Nopin,,0.4625
+P0335.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,,,0.4651
+P0336.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,sl,,0.479
+P0337.jpg,tesseract_psm7_whitelist,test,seen,Esohil,Geld,,0.4686
+P0338.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,ann,,0.4646
+P0339.jpg,tesseract_psm7_whitelist,test,seen,Ruchigold,ah,,0.4463
+P0340.jpg,tesseract_psm7_whitelist,test,unseen,Ciponaal,cr,,0.4978
+P0341.jpg,tesseract_psm7_whitelist,test,unseen,Azibact,paboe,,0.4771
+P0342.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Vanpeab,,0.4859
+P0343.jpg,tesseract_psm7_whitelist,test,unseen,Eylox,Fy,,0.4736
+P0344.jpg,tesseract_psm7_whitelist,test,seen,Montelon,Meth,,0.478
+P0345.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nopa,,0.4355
+P0346.jpg,tesseract_psm7_whitelist,test,unseen,Neopem,Ne fen,,0.4554
+P0347.jpg,tesseract_psm7_whitelist,test,unseen,Napxon,Nopyat,,0.482
+P0348.jpg,tesseract_psm7_whitelist,test,seen,Xiva,XM,,0.4582
+P0349.jpg,tesseract_psm7_whitelist,test,seen,xyflo,,,0.4414
+P0350.jpg,tesseract_psm7_whitelist,test,seen,Esohil,Gal,,0.4883
+P0351.jpg,tesseract_psm7_whitelist,test,seen,Kinate,nk,,0.4836
+P0352.jpg,tesseract_psm7_whitelist,test,unseen,Alben,Alben,,0.4529
+P0353.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Oye,,0.4698
+P0354.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Vanaeab,,0.4873
+P0355.jpg,tesseract_psm7_whitelist,test,unseen,Sponocid,Ga,,0.5039
+P0356.jpg,tesseract_psm7_whitelist,test,seen,Texit,Texit,,0.498
+P0357.jpg,tesseract_psm7_whitelist,test,unseen,Katomor,Kon,,0.4707
+P0358.jpg,tesseract_psm7_whitelist,test,unseen,Purtisol,pi,,0.4547
+P0359.jpg,tesseract_psm7_whitelist,test,seen,Monas,y4yns,,0.4694
+P0360.jpg,tesseract_psm7_whitelist,test,unseen,Normant,ua,,0.4924
+P0361.jpg,tesseract_psm7_whitelist,test,seen,Loxodol,Lia,,0.504
+P0362.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nee,,0.5184
+P0363.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Ey,,0.4642
+P0364.jpg,tesseract_psm7_whitelist,test,seen,Avolac,Hoke,,0.4707
+P0365.jpg,tesseract_psm7_whitelist,test,seen,Apeclo,vi,,0.4806
+P0366.jpg,tesseract_psm7_whitelist,test,unseen,Prestel,Pal,,0.4807
+P0367.jpg,tesseract_psm7_whitelist,test,unseen,Cinamycin,Crap,,0.5078
+P0368.jpg,tesseract_psm7_whitelist,test,seen,Flamex,Ea,,0.4877
+P0369.jpg,tesseract_psm7_whitelist,test,seen,Nexpro,Nee,,0.5352
+P0370.jpg,tesseract_psm7_whitelist,test,unseen,Ezytake,Soh,,0.4532
+P0371.jpg,tesseract_psm7_whitelist,test,seen,Anustat,Aru,,0.4405
+P0372.jpg,tesseract_psm7_whitelist,test,seen,Telmacal,Te,,0.495
+P0373.jpg,tesseract_psm7_whitelist,test,unseen,Coralcal,Corel,,0.5044
+P0374.jpg,tesseract_psm7_whitelist,test,seen,Apeclo,Apeela,,0.4908
+P0375.jpg,tesseract_psm7_whitelist,test,seen,Myolax,Dye,,0.4795
+P0376.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,Dona,,0.4863
+P0377.jpg,tesseract_psm7_whitelist,test,seen,Raditil,Rod,,0.529
+P0378.jpg,tesseract_psm7_whitelist,test,seen,Apeclo,Apeelo,,0.4953
+P0379.jpg,tesseract_psm7_whitelist,test,seen,Myolax,Coyle,,0.4642
+P0380.jpg,tesseract_psm7_whitelist,test,unseen,Decoral,Devote,,0.477
+P0381.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Vndtab,,0.4898
+P0382.jpg,tesseract_psm7_whitelist,test,seen,Fylox,Fle,,0.4777
+P0383.jpg,tesseract_psm7_whitelist,test,seen,Montelon,Maa,,0.4704
+P0384.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Clave,,0.4843
+P0385.jpg,tesseract_psm7_whitelist,test,unseen,Dexila,Duila,,0.5281
+P0386.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,Ds,,0.5155
+P0387.jpg,tesseract_psm7_whitelist,test,unseen,Napxon,,,0.4496
+P0388.jpg,tesseract_psm7_whitelist,test,seen,Apeclo,fj pelo,,0.5164
+P0389.jpg,tesseract_psm7_whitelist,test,seen,Nexpro,Nenora,,0.5792
+P0390.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Orloxe,,0.4638
+P0391.jpg,tesseract_psm7_whitelist,test,unseen,Rostil,Pe,,0.4971
+P0392.jpg,tesseract_psm7_whitelist,test,unseen,Bionic,Chan,,0.5162
+P0393.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nip,,0.5439
+P0394.jpg,tesseract_psm7_whitelist,test,unseen,Prestel,he,,0.4764
+P0395.jpg,tesseract_psm7_whitelist,test,seen,Tajenta,oy ata,,0.4653
+P0396.jpg,tesseract_psm7_whitelist,test,seen,Ecosprin,Cope,,0.4859
+P0397.jpg,tesseract_psm7_whitelist,test,unseen,Mixit,pat,,0.6858
+P0398.jpg,tesseract_psm7_whitelist,test,unseen,Medragust,hp,,0.5078
+P0399.jpg,tesseract_psm7_whitelist,test,unseen,Dexnaat,Dan,,0.5678
+P0400.jpg,tesseract_psm7_whitelist,test,unseen,Tojenta,a ate,,0.5138
+P0401.jpg,tesseract_psm7_whitelist,test,seen,Diaryl,,,0.507
+P0402.jpg,tesseract_psm7_whitelist,test,seen,Tarlica,Tonle,,0.4639
+P0403.jpg,tesseract_psm7_whitelist,test,seen,Raditil,,,0.4485
+P0404.jpg,tesseract_psm7_whitelist,test,seen,Fylox,Plex,,0.4843
+P0405.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Bile,,0.5036
+P0406.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,Dao,,0.4897
+P0407.jpg,tesseract_psm7_whitelist,test,seen,myolax,Py,,0.4626
+P0408.jpg,tesseract_psm7_whitelist,test,seen,Raditil,Ralf,,0.5005
+P0409.jpg,tesseract_psm7_whitelist,test,seen,Montelon,moth,,0.4534
+P0410.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,Du,,0.5276
+P0411.jpg,tesseract_psm7_whitelist,test,seen,Apeclo,Apcel,,0.4989
+P0412.jpg,tesseract_psm7_whitelist,test,unseen,Nebanol,Aa,,0.5293
+P0413.jpg,tesseract_psm7_whitelist,test,unseen,Prestel,Fro,,0.4961
+P0414.jpg,tesseract_psm7_whitelist,test,unseen,Gestirenol,ufee,,0.5375
+P0415.jpg,tesseract_psm7_whitelist,test,unseen,Coraleal,roll,,0.5034
+P0416.jpg,tesseract_psm7_whitelist,test,unseen,Orofer,ort,,0.4744
+P0417.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,Dan,,0.4658
+P0418.jpg,tesseract_psm7_whitelist,test,seen,Xyflo,rath,,0.5287
+P0419.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,are,,0.507
+P0420.jpg,tesseract_psm7_whitelist,test,unseen,Utifos,,,0.4871
+P0421.jpg,tesseract_psm7_whitelist,test,unseen,Elodep,Glodep,,0.5031
+P0422.jpg,tesseract_psm7_whitelist,test,seen,Tryptin,Trey,,0.5032
+P0423.jpg,tesseract_psm7_whitelist,test,seen,Itokine,CtoKiut,,0.5081
+P0424.jpg,tesseract_psm7_whitelist,test,unseen,Atoz,AM fm,,0.4642
+P0425.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,Nxt Mh,,0.4642
+P0426.jpg,tesseract_psm7_whitelist,test,seen,Clavutil,Clavyti,,0.5033
+P0427.jpg,tesseract_psm7_whitelist,test,unseen,Bilau,Bilan,,0.5081
+P0428.jpg,tesseract_psm7_whitelist,test,unseen,Trilock,ly a,,0.4856
+P0429.jpg,tesseract_psm7_whitelist,test,unseen,ocof,ocoy,,0.5384
+P0430.jpg,tesseract_psm7_whitelist,test,seen,Cortan,Getau,,0.509
+P0431.jpg,tesseract_psm7_whitelist,test,seen,Ecosprin,Case,,0.4994
+P0432.jpg,tesseract_psm7_whitelist,test,seen,Rosuva,,,0.4769
+P0433.jpg,tesseract_psm7_whitelist,test,seen,Telmidip,To,,0.4782
+P0434.jpg,tesseract_psm7_whitelist,test,unseen,Zo.mups 20,a,,0.5237
+P0435.jpg,tesseract_psm7_whitelist,test,unseen,Levox,Levox,,0.48
+P0436.jpg,tesseract_psm7_whitelist,test,unseen,Bilau,rilau,,0.5646
+P0437.jpg,tesseract_psm7_whitelist,test,unseen,Trilock,hy ud,,0.5399
+P0438.jpg,tesseract_psm7_whitelist,test,unseen,Brezofil,,,0.4453
+P0439.jpg,tesseract_psm7_whitelist,test,seen,Ambrox,Amltox,,0.4849
+P0440.jpg,tesseract_psm7_whitelist,test,seen,Telmidip,a,,0.4837
+P0441.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nexe,,0.5193
+P0442.jpg,tesseract_psm7_whitelist,test,unseen,Bilau,,,0.4663
+P0443.jpg,tesseract_psm7_whitelist,test,seen,Itokine,Toles,,0.4357
+P0444.jpg,tesseract_psm7_whitelist,test,seen,Nexum Mups 20,NG Mi,,0.4177
+P0445.jpg,tesseract_psm7_whitelist,test,unseen,Brodil,Br,,0.4897
+P0446.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,bicne,,0.474
+P0447.jpg,tesseract_psm7_whitelist,test,seen,pantonix,pf,,0.5009
+P0448.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Ga,,0.4807
+P0449.jpg,tesseract_psm7_whitelist,test,unseen,Tigover,Ts over,,0.4949
+P0450.jpg,tesseract_psm7_whitelist,test,unseen,Raditril,Qt,,0.4696
+P0451.jpg,tesseract_psm7_whitelist,test,seen,melpred,trp,,0.4535
+P0452.jpg,tesseract_psm7_whitelist,test,seen,Esohil,Cs,,0.4788
+P0453.jpg,tesseract_psm7_whitelist,test,unseen,Apeelo,tu,,0.4915
+P0454.jpg,tesseract_psm7_whitelist,test,unseen,Telmiaip,Teh,,0.5383
+P0455.jpg,tesseract_psm7_whitelist,test,seen,Rivo,Nn,,0.4823
+P0456.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Brlave,,0.4844
+P0457.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nopa,,0.5053
+P0458.jpg,tesseract_psm7_whitelist,test,seen,xyflo,,,0.5283
+P0459.jpg,tesseract_psm7_whitelist,test,unseen,Tuspel,Tul,,0.541
+P0460.jpg,tesseract_psm7_whitelist,test,seen,Esohil,Cs,,0.5017
+P0461.jpg,tesseract_psm7_whitelist,test,seen,Rivo,Rie,,0.4949
+P0462.jpg,tesseract_psm7_whitelist,test,unseen,Adora,pei,,0.5221
+P0463.jpg,tesseract_psm7_whitelist,test,seen,Nexe,dit,,0.483
+P0464.jpg,tesseract_psm7_whitelist,test,seen,Ligazid,hil,,0.5367
+P0465.jpg,tesseract_psm7_whitelist,test,unseen,Telmiva,Tava,,0.487
+P0466.jpg,tesseract_psm7_whitelist,test,unseen,Furotil,Fitel,,0.4882
+P0467.jpg,tesseract_psm7_whitelist,test,unseen,Alatol,Maho,,0.4848
+P0468.jpg,tesseract_psm7_whitelist,test,unseen,Coralcal,,,0.4622
+P0469.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nee,,0.4621
+P0470.jpg,tesseract_psm7_whitelist,test,seen,Itokine,Toldue,,0.5134
+P0471.jpg,tesseract_psm7_whitelist,test,seen,Tryptin,Tp,,0.5125
+P0472.jpg,tesseract_psm7_whitelist,test,seen,Nexe mups,Neve 7,,0.4789
+P0473.jpg,tesseract_psm7_whitelist,test,unseen,Duoblock,Dwobuk,,0.4881
+P0474.jpg,tesseract_psm7_whitelist,test,unseen,Inderal,Tnwwb,,0.4943
+P0475.jpg,tesseract_psm7_whitelist,test,unseen,Coralcal,A,,0.4928
+P0476.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Chye,,0.5124
+P0477.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,orncah,,0.5237
+P0478.jpg,tesseract_psm7_whitelist,test,unseen,Gavinaaf,it,,0.5103
+P0479.jpg,tesseract_psm7_whitelist,test,unseen,Rhinomist,st,,0.4828
+P0480.jpg,tesseract_psm7_whitelist,test,unseen,Nopxon,Nt,,0.4928
+P0481.jpg,tesseract_psm7_whitelist,test,unseen,Carticare,fat,,0.4907
+P0482.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,vonttad,,0.4778
+P0483.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Pilon,,0.4447
+P0484.jpg,tesseract_psm7_whitelist,test,seen,Raditil,,,0.4708
+P0485.jpg,tesseract_psm7_whitelist,test,unseen,Ralee,Ralel,,0.522
+P0486.jpg,tesseract_psm7_whitelist,test,unseen,Prestel,Pate,,0.5186
+P0487.jpg,tesseract_psm7_whitelist,test,unseen,Rofixim,Rtn,,0.5052
+P0488.jpg,tesseract_psm7_whitelist,test,seen,Nexpro,Nevptt,,0.5037
+P0489.jpg,tesseract_psm7_whitelist,test,unseen,Vonorab,via,,0.515
+P0490.jpg,tesseract_psm7_whitelist,test,seen,kinate,Kibale,,0.5726
+P0491.jpg,tesseract_psm7_whitelist,test,seen,Algin,Alin,,0.5002
+P0492.jpg,tesseract_psm7_whitelist,test,unseen,ucrafate,Utopt,,0.5119
+P0493.jpg,tesseract_psm7_whitelist,test,unseen,Gavinaaf,bin,,0.4731
+P0494.jpg,tesseract_psm7_whitelist,test,seen,Duracef,vate,,0.4889
+P0495.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Neve,,0.4991
+P0496.jpg,tesseract_psm7_whitelist,test,unseen,Fixgul,Fg,,0.5123
+P0497.jpg,tesseract_psm7_whitelist,test,seen,Rolac,Rolae,,0.5435
+P0498.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nao,,0.5332
+P0499.jpg,tesseract_psm7_whitelist,test,seen,Alcet,pleet,,0.5439
+P0500.jpg,tesseract_psm7_whitelist,test,seen,Arlin,Adin,,0.5116
+P0501.jpg,tesseract_psm7_whitelist,test,seen,Spilac,spike,,0.4944
+P0502.jpg,tesseract_psm7_whitelist,test,unseen,Lactu,Lact,,0.49
+P0503.jpg,tesseract_psm7_whitelist,test,seen,Nexe mups,inten,,0.4806
+P0504.jpg,tesseract_psm7_whitelist,test,seen,Algin,Alin,,0.5003
+P0505.jpg,tesseract_psm7_whitelist,test,seen,Nexpro,Nevgt,,0.4109
+P0506.jpg,tesseract_psm7_whitelist,test,seen,Kinate,Et,,0.4468
+P0507.jpg,tesseract_psm7_whitelist,test,seen,Amilin,hl,,0.4801
+P0508.jpg,tesseract_psm7_whitelist,test,seen,Utromeg,vat,,0.4738
+P0509.jpg,tesseract_psm7_whitelist,test,unseen,Apeelo,fipeelo,,0.4487
+P0510.jpg,tesseract_psm7_whitelist,test,unseen,Prestel,Roe,,0.4672
+P0511.jpg,tesseract_psm7_whitelist,test,seen,Fylox,baler,,0.5162
+P0512.jpg,tesseract_psm7_whitelist,test,seen,Avloclav,vl tev,,0.4926
+P0513.jpg,tesseract_psm7_whitelist,test,unseen,Klabid,Kab,,0.49
+P0514.jpg,tesseract_psm7_whitelist,test,unseen,Dexila,Huth,,0.4932
+P0515.jpg,tesseract_psm7_whitelist,test,unseen,Atozen,Foner,,0.5247
+P0516.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nopa,,0.4976
+P0517.jpg,tesseract_psm7_whitelist,test,unseen,Mixit,Miyit,,0.5065
+P0518.jpg,tesseract_psm7_whitelist,test,seen,Normens,Nomad,,0.4673
+P0519.jpg,tesseract_psm7_whitelist,test,seen,Raditil,Pai,,0.4795
+P0520.jpg,tesseract_psm7_whitelist,test,seen,Vonocab,Vue,,0.4951
+P0521.jpg,tesseract_psm7_whitelist,test,seen,Furotil Plus,riety,,0.5166
+P0522.jpg,tesseract_psm7_whitelist,test,seen,Algin,ak,,0.5264
+P0523.jpg,tesseract_psm7_whitelist,test,seen,hemofix,har,,0.5034
+P0524.jpg,tesseract_psm7_whitelist,test,unseen,kindical D,ual,,0.4945
+P0525.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,Cjusrene,,0.4897
+P0526.jpg,tesseract_psm7_whitelist,test,unseen,Feup,Feup,,0.4903
+P0527.jpg,tesseract_psm7_whitelist,test,unseen,Cidex,CK,,0.5587
+P0528.jpg,tesseract_psm7_whitelist,test,seen,Nexpro,Nanpea,,0.497
+P0529.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Alor,,0.5384
+P0530.jpg,tesseract_psm7_whitelist,test,unseen,Airmont,ned,,0.4227
+P0531.jpg,tesseract_psm7_whitelist,test,unseen,Sardopa,iy he,,0.4529
+P0532.jpg,tesseract_psm7_whitelist,test,unseen,Adovas,Alva,,0.4219
+P0533.jpg,tesseract_psm7_whitelist,test,seen,Normens,NSnunchy,,0.4211
+P0534.jpg,tesseract_psm7_whitelist,test,seen,Loxodol,iol,,0.4338
+P0535.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nedey,,0.4317
+P0536.jpg,tesseract_psm7_whitelist,test,unseen,Seko,sels,,0.4468
+P0537.jpg,tesseract_psm7_whitelist,test,seen,Nexe,nee,,0.4491
+P0538.jpg,tesseract_psm7_whitelist,test,seen,Indo,ph,,0.4484
+P0539.jpg,tesseract_psm7_whitelist,test,unseen,Seko,Jef,,0.4618
+P0540.jpg,tesseract_psm7_whitelist,test,seen,Nexe,rye,,0.4566
+P0541.jpg,tesseract_psm7_whitelist,test,seen,Texit,exif,,0.4774
+P0542.jpg,tesseract_psm7_whitelist,test,seen,Finix,fowl,,0.4683
+P0543.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nay,,0.4979
+P0544.jpg,tesseract_psm7_whitelist,test,unseen,Seko,Seka,,0.4996
+P0545.jpg,tesseract_psm7_whitelist,test,unseen,Seko,Seho,,0.5607
+P0546.jpg,tesseract_psm7_whitelist,test,seen,Esonix,fast,,0.6205
+P0547.jpg,tesseract_psm7_whitelist,test,unseen,K-flex,4,,0.6172
+P0548.jpg,tesseract_psm7_whitelist,test,unseen,herpex,bale,,0.6126
+P0549.jpg,tesseract_psm7_whitelist,test,seen,Indo,nds,,0.5914
+P0550.jpg,tesseract_psm7_whitelist,test,seen,Nexe,nie,,0.6229
+P0551.jpg,tesseract_psm7_whitelist,test,unseen,Seko,Sef,,0.6461
+P0552.jpg,tesseract_psm7_whitelist,test,unseen,Seko,Jeke,,0.6392
+P0553.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Neve,,0.6641
+P0554.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Nae,,0.7891
+P0555.jpg,tesseract_psm7_whitelist,test,unseen,Seko,Selo,,0.818
+P0556.jpg,tesseract_psm7_whitelist,test,seen,Indo,Jn,,0.6678
+P0557.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Net,,0.6983
+P0558.jpg,tesseract_psm7_whitelist,test,seen,Arlin,Aylin,,0.7816
+P0559.jpg,tesseract_psm7_whitelist,test,seen,Ceevit,Cart,,0.6523
+P0560.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,Das,,0.5938
+P0561.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Bilaye,,0.584
+P0562.jpg,tesseract_psm7_whitelist,test,unseen,Ezytake,oy Ike,,0.5785
+P0563.jpg,tesseract_psm7_whitelist,test,unseen,viodin,Viodhn,,0.5681
+P0564.jpg,tesseract_psm7_whitelist,test,seen,Anustat,Phaht,,0.6315
+P0565.jpg,tesseract_psm7_whitelist,test,seen,Tryptin,,,0.5913
+P0566.jpg,tesseract_psm7_whitelist,test,seen,Montelon,bin,,0.5477
+P0567.jpg,tesseract_psm7_whitelist,test,unseen,Lyric,lyr G,,0.524
+P0568.jpg,tesseract_psm7_whitelist,test,seen,Dextac,Dada,,0.5158
+P0569.jpg,tesseract_psm7_whitelist,test,unseen,Flexi,Plax,,0.5021
+P0570.jpg,tesseract_psm7_whitelist,test,seen,Beklo,ok,,0.4646
+P0571.jpg,tesseract_psm7_whitelist,test,seen,Xiva,Xv,,0.4635
+P0572.jpg,tesseract_psm7_whitelist,test,seen,Xyflo,2,,0.4974
+P0573.jpg,tesseract_psm7_whitelist,test,seen,Bilaxe,Atha,,0.5008
+P0574.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,,,0.4974
+P0575.jpg,tesseract_psm7_whitelist,test,seen,Frenxit,Fyengit,,0.4815
+P0576.jpg,tesseract_psm7_whitelist,test,seen,Bexitrol,Base,,0.4938
+P0577.jpg,tesseract_psm7_whitelist,test,seen,Methicap,He,,0.4951
+P0578.jpg,tesseract_psm7_whitelist,test,seen,Cefotil,Cot,,0.4654
+P0579.jpg,tesseract_psm7_whitelist,test,seen,Nexe,Noxd,,0.5014
+P0580.jpg,tesseract_psm7_whitelist,test,seen,HPR DS,es,,0.5144
+P0581.jpg,tesseract_psm7_whitelist,test,seen,Fixocard,aa,,0.4893
+P0582.jpg,tesseract_psm7_whitelist,test,seen,Telmacal,Time,,0.4849
+P0583.jpg,tesseract_psm7_whitelist,test,seen,Tajenta,Ti,,0.4824
+P0584.jpg,tesseract_psm7_whitelist,test,seen,Diaryl,Dive,,0.4997
+P0585.jpg,tesseract_psm7_whitelist,test,unseen,mixit,Minit,,0.4969
+P0586.jpg,tesseract_psm7_whitelist,test,seen,Dexnaaf,Denn of,,0.4708
+P0587.jpg,tesseract_psm7_whitelist,test,seen,Povital,Pot,,0.4877
+P0588.jpg,tesseract_psm7_whitelist,test,seen,Flamyd,Foy,,0.4425
+P0589.jpg,tesseract_psm7_whitelist,test,unseen,Delanix,Dalai,,0.7153
+P0590.jpg,tesseract_psm7_whitelist,test,seen,Torax,fortr,,0.4947
+P0591.jpg,tesseract_psm7_whitelist,test,seen,Fixgut,Figur,,0.4898
+P0592.jpg,tesseract_psm7_whitelist,test,seen,Ratinol,let f,,0.4818
+P0593.jpg,tesseract_psm7_whitelist,test,seen,Lactomore,buna,,0.4723
+P0594.jpg,tesseract_psm7_whitelist,test,seen,Novotril,tha,,0.491
+P0595.jpg,tesseract_psm7_whitelist,test,seen,Voltalin,al,,0.4772
+P0596.jpg,tesseract_psm7_whitelist,test,seen,Telmivas,Tatnivd,,0.5717
+P0597.jpg,tesseract_psm7_whitelist,test,seen,Pantonix,fo,,0.6714
+P0598.jpg,tesseract_psm7_whitelist,test,unseen,fusid,fisid,,0.7377
+P0599.jpg,tesseract_psm7_whitelist,test,unseen,Anfree,ble,,0.9792
+P0600.jpg,tesseract_psm7_whitelist,test,unseen,Disopan,Ds,,0.7891
+P0601.jpg,tesseract_psm7_whitelist,test,unseen,Amlocal,frovtal,,0.7049
+P0602.jpg,tesseract_psm7_whitelist,test,seen,escilex,ESllaey,,0.8001
+P0603.jpg,tesseract_psm7_whitelist,test,unseen,Estes 300,tis0,,0.6278
+P0604.jpg,tesseract_psm7_whitelist,test,seen,escilex,LAtley,,0.5938
+P0605.jpg,tesseract_psm7_whitelist,test,unseen,Analac,4 v,,0.5825
+P0606.jpg,tesseract_psm7_whitelist,test,seen,Zimax,Dimay,,0.6074
+P0607.jpg,tesseract_psm7_whitelist,test,seen,Dexter,,,0.6266
+P0608.jpg,tesseract_psm7_whitelist,test,seen,Xinc,nt,,0.6581
+P0609.jpg,tesseract_psm7_whitelist,test,unseen,Ben A,Drnl4,,0.5859
+P0610.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Dirh,,0.575
+P0611.jpg,tesseract_psm7_whitelist,test,unseen,Vorinox,Vion XK,,0.6172
+P0612.jpg,tesseract_psm7_whitelist,test,seen,Xyril,x70,,0.5686
+P0613.jpg,tesseract_psm7_whitelist,test,seen,Fenadin,fenabnl,,0.5311
+P0614.jpg,tesseract_psm7_whitelist,test,seen,Bilan,pilow,,0.52
+P0615.jpg,tesseract_psm7_whitelist,test,seen,Dexter,i,,0.5073
+P0616.jpg,tesseract_psm7_whitelist,test,unseen,Deflacort,hefes,,0.4902
+P0617.jpg,tesseract_psm7_whitelist,test,unseen,Estes 300,Gnhl,,0.4605
+P0618.jpg,tesseract_psm7_whitelist,test,seen,clavusef,,,0.4366
+P0619.jpg,tesseract_psm7_whitelist,test,seen,DON A,UWA,,0.4339
+P0620.jpg,tesseract_psm7_whitelist,test,unseen,Panaseng,,,0.4867
+P0621.jpg,tesseract_psm7_whitelist,test,seen,xinc B,war,,0.463
+P0622.jpg,tesseract_psm7_whitelist,test,seen,M-Kast,melon,,0.5078
+P0623.jpg,tesseract_psm7_whitelist,test,unseen,Bexter,Bethea,,0.53
+P0624.jpg,tesseract_psm7_whitelist,test,seen,cildip,Clb,,0.5059
+P0625.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Moen,,0.4869
+P0626.jpg,tesseract_psm7_whitelist,test,unseen,vorinox,Vanne x,,0.4973
+P0627.jpg,tesseract_psm7_whitelist,test,seen,Xyril,xyn,,0.4683
+P0628.jpg,tesseract_psm7_whitelist,test,seen,Fenadin,fenabn,,0.5265
+P0629.jpg,tesseract_psm7_whitelist,test,seen,Bilan,lw,,0.4636
+P0630.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Ly,,0.4702
+P0631.jpg,tesseract_psm7_whitelist,test,unseen,Phenocid,phonate,,0.4544
+P0632.jpg,tesseract_psm7_whitelist,test,unseen,viglimet,heteap,,0.4525
+P0633.jpg,tesseract_psm7_whitelist,test,unseen,Glymed,,,0.4307
+P0634.jpg,tesseract_psm7_whitelist,test,seen,Dexter,bihat,,0.4825
+P0635.jpg,tesseract_psm7_whitelist,test,unseen,ropitor,Depp,,0.4664
+P0636.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,by,,0.4686
+P0637.jpg,tesseract_psm7_whitelist,test,unseen,methomol,New,,0.5189
+P0638.jpg,tesseract_psm7_whitelist,test,seen,Relaxo,whooif,,0.5159
+P0639.jpg,tesseract_psm7_whitelist,test,seen,Dexter,leLayo,,0.481
+P0640.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Doxl,,0.5603
+P0641.jpg,tesseract_psm7_whitelist,test,seen,Emlidus,Eanlide,,0.5074
+P0642.jpg,tesseract_psm7_whitelist,test,unseen,lanolin,Nunn,,0.5073
+P0643.jpg,tesseract_psm7_whitelist,test,seen,m-lucas 10,fll,,0.4419
+P0644.jpg,tesseract_psm7_whitelist,test,seen,DON A,oda,,0.4429
+P0645.jpg,tesseract_psm7_whitelist,test,seen,Xinc,NIal,,0.4607
+P0646.jpg,tesseract_psm7_whitelist,test,seen,norium,Noyve,,0.4745
+P0647.jpg,tesseract_psm7_whitelist,test,seen,Nameton,Nine,,0.5084
+P0648.jpg,tesseract_psm7_whitelist,test,unseen,voligel,vitae,,0.4879
+P0649.jpg,tesseract_psm7_whitelist,test,unseen,Gel,get,,0.4541
+P0650.jpg,tesseract_psm7_whitelist,test,unseen,Combicid,,,0.4558
+P0651.jpg,tesseract_psm7_whitelist,test,seen,cildip,Oh,,0.5061
+P0652.jpg,tesseract_psm7_whitelist,test,unseen,Naproxen,Neyoxen,,0.4819
+P0653.jpg,tesseract_psm7_whitelist,test,seen,Salost,bxlosp,,0.5073
+P0654.jpg,tesseract_psm7_whitelist,test,seen,Dexter,ml,,0.4885
+P0655.jpg,tesseract_psm7_whitelist,test,seen,m-lucas 10,mehonip,,0.4785
+P0656.jpg,tesseract_psm7_whitelist,test,unseen,propenta,frfmact,,0.4634
+P0657.jpg,tesseract_psm7_whitelist,test,seen,Ecosprin,Cl,,0.6146
+P0658.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Dopbe,,0.4542
+P0659.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Deny,,0.4644
+P0660.jpg,tesseract_psm7_whitelist,test,unseen,Gefapix,Cpa,,0.4565
+P0661.jpg,tesseract_psm7_whitelist,test,unseen,Monas 10,a,,0.4287
+P0662.jpg,tesseract_psm7_whitelist,test,seen,fexo,fexe,,0.4817
+P0663.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Leyes,,0.4213
+P0664.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,Nifumef,,0.4201
+P0665.jpg,tesseract_psm7_whitelist,test,seen,m-lucas 10,tht,,0.4208
+P0666.jpg,tesseract_psm7_whitelist,test,unseen,Naproxen,Neaweptud,,0.4138
+P0667.jpg,tesseract_psm7_whitelist,test,unseen,radiflex,ltt,,0.5468
+P0668.jpg,tesseract_psm7_whitelist,test,seen,DON A,olontd,,0.4389
+P0669.jpg,tesseract_psm7_whitelist,test,seen,Dexter 60,Dust,,0.4632
+P0670.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,,,0.4292
+P0671.jpg,tesseract_psm7_whitelist,test,unseen,moxilin,Movin,,0.4477
+P0672.jpg,tesseract_psm7_whitelist,test,seen,Montene,foot,,0.6054
+P0673.jpg,tesseract_psm7_whitelist,test,seen,Fenadin,ful,,0.4813
+P0674.jpg,tesseract_psm7_whitelist,test,seen,Napa,A4,,0.4725
+P0675.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Dep,,0.5383
+P0676.jpg,tesseract_psm7_whitelist,test,unseen,probio,fob,,0.5028
+P0677.jpg,tesseract_psm7_whitelist,test,seen,DON A,Dy,,0.5249
+P0678.jpg,tesseract_psm7_whitelist,test,unseen,denixil,Du wl,,0.4935
+P0679.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,Nuwaten,,0.5253
+P0680.jpg,tesseract_psm7_whitelist,test,seen,Asynta,Ayo,,0.5243
+P0681.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Derhe,,0.4919
+P0682.jpg,tesseract_psm7_whitelist,test,seen,Bislol,Cn,,0.4646
+P0683.jpg,tesseract_psm7_whitelist,test,seen,rosu,bed,,0.4557
+P0684.jpg,tesseract_psm7_whitelist,test,seen,Dexter,leyp,,0.4864
+P0685.jpg,tesseract_psm7_whitelist,test,seen,Alfane,fdpohe,,0.4502
+P0686.jpg,tesseract_psm7_whitelist,test,seen,DON A,Doi,,0.4473
+P0687.jpg,tesseract_psm7_whitelist,test,seen,Dexter,,,0.482
+P0688.jpg,tesseract_psm7_whitelist,test,seen,Avolac,Abe,,0.5062
+P0689.jpg,tesseract_psm7_whitelist,test,unseen,Toramax,Tovamey,,0.4974
+P0690.jpg,tesseract_psm7_whitelist,test,seen,Relentus,ela,,0.5022
+P0691.jpg,tesseract_psm7_whitelist,test,seen,arth,Hyth,,0.5121
+P0692.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,Neworreed,,0.5286
+P0693.jpg,tesseract_psm7_whitelist,test,unseen,Calbon,Coulbin,,0.5094
+P0694.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Derbe,,0.4895
+P0695.jpg,tesseract_psm7_whitelist,test,unseen,Flamfix,flembig,,0.46
+P0696.jpg,tesseract_psm7_whitelist,test,seen,arth,Aryih,,0.4965
+P0697.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,nestor,,0.4613
+P0698.jpg,tesseract_psm7_whitelist,test,seen,m-lucas 10,ads 1,,0.5103
+P0699.jpg,tesseract_psm7_whitelist,test,seen,m-lucas,Mnlon,,0.5064
+P0700.jpg,tesseract_psm7_whitelist,test,seen,Fenadin,Feoaba,,0.5157
+P0701.jpg,tesseract_psm7_whitelist,test,unseen,Terbikill,Tevbikell,,0.5471
+P0702.jpg,tesseract_psm7_whitelist,test,seen,Xyril,yynl,,0.5034
+P0703.jpg,tesseract_psm7_whitelist,test,seen,Biscor,ysh,,0.5116
+P0704.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Myohe,,0.5193
+P0705.jpg,tesseract_psm7_whitelist,test,unseen,Combicid,Cas,,0.5044
+P0706.jpg,tesseract_psm7_whitelist,test,seen,Gintex,Ghtop,,0.4504
+P0707.jpg,tesseract_psm7_whitelist,test,seen,Estes,Lites,,0.4511
+P0708.jpg,tesseract_psm7_whitelist,test,unseen,Setra,Sch,,0.4784
+P0709.jpg,tesseract_psm7_whitelist,test,seen,Escilex,Esuibx,,0.5604
+P0710.jpg,tesseract_psm7_whitelist,test,seen,vigorex,Vga,,0.4575
+P0711.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Denke,,0.4424
+P0712.jpg,tesseract_psm7_whitelist,test,seen,E-vit,Ew,,0.4382
+P0713.jpg,tesseract_psm7_whitelist,test,seen,m-lucas 10,pint,,0.514
+P0714.jpg,tesseract_psm7_whitelist,test,seen,Ecosprin Plus,Ef,,0.4588
+P0715.jpg,tesseract_psm7_whitelist,test,seen,Rivarox,liany,,0.453
+P0716.jpg,tesseract_psm7_whitelist,test,seen,Bislol,hielot,,0.472
+P0717.jpg,tesseract_psm7_whitelist,test,seen,rosu,Bue,,0.507
+P0718.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Dsrf,,0.505
+P0719.jpg,tesseract_psm7_whitelist,test,seen,Alfane,Hifi,,0.5306
+P0720.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,Nurohew,,0.4489
+P0721.jpg,tesseract_psm7_whitelist,test,seen,m-lucas 10,Mbt,,0.4606
+P0722.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Lippe,,0.4706
+P0723.jpg,tesseract_psm7_whitelist,test,seen,Calboral dx,Glntd X,,0.465
+P0724.jpg,tesseract_psm7_whitelist,test,unseen,deviry,Deej,,0.4856
+P0725.jpg,tesseract_psm7_whitelist,test,seen,Bislol,Spr,,0.5141
+P0726.jpg,tesseract_psm7_whitelist,test,seen,rosu,Cave,,0.484
+P0727.jpg,tesseract_psm7_whitelist,test,unseen,vbi care,bore,,0.4305
+P0728.jpg,tesseract_psm7_whitelist,test,unseen,ENQ,Enb,,0.4522
+P0729.jpg,tesseract_psm7_whitelist,test,unseen,Setra,Ce,,0.4842
+P0730.jpg,tesseract_psm7_whitelist,test,seen,Gintex,hint,,0.4612
+P0731.jpg,tesseract_psm7_whitelist,test,seen,vigorex,wns,,0.5183
+P0732.jpg,tesseract_psm7_whitelist,test,seen,Dexter,yeh,,0.4072
+P0733.jpg,tesseract_psm7_whitelist,test,seen,clacef,clot,,0.4622
+P0734.jpg,tesseract_psm7_whitelist,test,seen,m-lucas 10,a,,0.469
+P0735.jpg,tesseract_psm7_whitelist,test,seen,acliz plus,Daphyee,,0.5026
+P0736.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Juels,,0.5253
+P0737.jpg,tesseract_psm7_whitelist,test,unseen,Amlip,Joxhe,,0.4773
+P0738.jpg,tesseract_psm7_whitelist,test,seen,Cildip,cll,,0.4797
+P0739.jpg,tesseract_psm7_whitelist,test,unseen,denixil,wal,,0.4759
+P0740.jpg,tesseract_psm7_whitelist,test,unseen,folzin,palin,,0.4695
+P0741.jpg,tesseract_psm7_whitelist,test,seen,Calboral,ulyort,,0.4801
+P0742.jpg,tesseract_psm7_whitelist,test,seen,esprazo,Byprtls,,0.4797
+P0743.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nour,,0.5177
+P0744.jpg,tesseract_psm7_whitelist,test,seen,acliz plus,lt,,0.4984
+P0745.jpg,tesseract_psm7_whitelist,test,unseen,geolan,ba,,0.5439
+P0746.jpg,tesseract_psm7_whitelist,test,seen,naprox,Nuproy,,0.52
+P0747.jpg,tesseract_psm7_whitelist,test,seen,esprazo,bsprdpo,,0.5329
+P0748.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nip,,0.5331
+P0749.jpg,tesseract_psm7_whitelist,test,seen,Zimax,py,,0.4854
+P0750.jpg,tesseract_psm7_whitelist,test,seen,montene,ual,,0.4983
+P0751.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Nato,,0.4821
+P0752.jpg,tesseract_psm7_whitelist,test,seen,Calboral,lho,,0.5127
+P0753.jpg,tesseract_psm7_whitelist,test,unseen,Amlip,frp,,0.4804
+P0754.jpg,tesseract_psm7_whitelist,test,seen,Calboral,culbortl,,0.4578
+P0755.jpg,tesseract_psm7_whitelist,test,unseen,folzin,Flha,,0.5294
+P0756.jpg,tesseract_psm7_whitelist,test,seen,Esprazo,bspale,,0.503
+P0757.jpg,tesseract_psm7_whitelist,test,seen,viset,Viget,,0.4813
+P0758.jpg,tesseract_psm7_whitelist,test,seen,Neuro-B,Nand,,0.4877
+P0759.jpg,tesseract_psm7_whitelist,test,seen,Napa,Cutan,,0.4831
+P0760.jpg,tesseract_psm7_whitelist,test,unseen,Cap. Foldin,fir,,0.5401
+P0761.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Oar,,0.4697
+P0762.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Novum,,0.4616
+P0763.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Newyp,,0.4705
+P0764.jpg,tesseract_psm7_whitelist,test,seen,Napa,Naga,,0.4664
+P0765.jpg,tesseract_psm7_whitelist,test,seen,lecor,Mat,,0.4678
+P0766.jpg,tesseract_psm7_whitelist,test,unseen,Revarol,Poe,,0.4659
+P0767.jpg,tesseract_psm7_whitelist,test,unseen,Gerhinal,hn,,0.5057
+P0768.jpg,tesseract_psm7_whitelist,test,unseen,folzin,Foose,,0.5001
+P0769.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Now,,0.4599
+P0770.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Nuun,,0.4527
+P0771.jpg,tesseract_psm7_whitelist,test,seen,Napa,NiPa,,0.4322
+P0772.jpg,tesseract_psm7_whitelist,test,seen,Calboral,,,0.4806
+P0773.jpg,tesseract_psm7_whitelist,test,seen,Montene,Manne,,0.5039
+P0774.jpg,tesseract_psm7_whitelist,test,seen,calboral,yy,,0.4779
+P0775.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,ypprsyn,,0.4667
+P0776.jpg,tesseract_psm7_whitelist,test,unseen,Plus,plud,,0.4767
+P0777.jpg,tesseract_psm7_whitelist,test,seen,Dekalin,ofan,,0.539
+P0778.jpg,tesseract_psm7_whitelist,test,seen,Zimax,gpa,,0.5243
+P0779.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,year,,0.4868
+P0780.jpg,tesseract_psm7_whitelist,test,seen,Calboral,ulin,,0.494
+P0781.jpg,tesseract_psm7_whitelist,test,seen,Flugal,fl,,0.4982
+P0782.jpg,tesseract_psm7_whitelist,test,seen,lecor,Ineo,,0.4555
+P0783.jpg,tesseract_psm7_whitelist,test,unseen,A-fun,Aur,,0.4343
+P0784.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Boils,,0.4795
+P0785.jpg,tesseract_psm7_whitelist,test,unseen,Amlip,AinlD,,0.4789
+P0786.jpg,tesseract_psm7_whitelist,test,seen,calboral,ult,,0.5324
+P0787.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,fold,,0.541
+P0788.jpg,tesseract_psm7_whitelist,test,seen,Nexum,bspate,,0.4971
+P0789.jpg,tesseract_psm7_whitelist,test,unseen,visel,Vise,,0.5276
+P0790.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Neg,,0.5303
+P0791.jpg,tesseract_psm7_whitelist,test,seen,Calboral,lian,,0.4995
+P0792.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,Folin,,0.4779
+P0793.jpg,tesseract_psm7_whitelist,test,unseen,epitra,laut,,0.4541
+P0794.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nur,,0.4624
+P0795.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Und,,0.4264
+P0796.jpg,tesseract_psm7_whitelist,test,seen,Montene,,,0.4005
+P0797.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,figon,,0.4497
+P0798.jpg,tesseract_psm7_whitelist,test,unseen,Ambroy,tron,,0.4939
+P0799.jpg,tesseract_psm7_whitelist,test,seen,Desolon,Nuva,,0.5274
+P0800.jpg,tesseract_psm7_whitelist,test,unseen,pel. Desolan,ay,,0.4673
+P0801.jpg,tesseract_psm7_whitelist,test,seen,Barbit,arn,,0.483
+P0802.jpg,tesseract_psm7_whitelist,test,seen,Flugal,fps,,0.4701
+P0803.jpg,tesseract_psm7_whitelist,test,seen,Naprox,Bypreln,,0.4644
+P0804.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nua,,0.4137
+P0805.jpg,tesseract_psm7_whitelist,test,seen,calboral,agllyrt,,0.4577
+P0806.jpg,tesseract_psm7_whitelist,test,unseen,Arnitip,Anh,,0.4974
+P0807.jpg,tesseract_psm7_whitelist,test,unseen,epitra,Gert,,0.4905
+P0808.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,Folzin,,0.4469
+P0809.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Calbordl,,0.4391
+P0810.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Nogum,,0.4876
+P0811.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nbstr,,0.4923
+P0812.jpg,tesseract_psm7_whitelist,test,unseen,Linax,Lindy,,0.5084
+P0813.jpg,tesseract_psm7_whitelist,test,seen,Montene,Mordene,,0.4713
+P0814.jpg,tesseract_psm7_whitelist,test,seen,Microgest,Mieayt,,0.4787
+P0815.jpg,tesseract_psm7_whitelist,test,unseen,Revatol,bua,,0.471
+P0816.jpg,tesseract_psm7_whitelist,test,seen,Calboral,palbored,,0.4544
+P0817.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,Polen,,0.4686
+P0818.jpg,tesseract_psm7_whitelist,test,seen,Norium,Naoeuth,,0.4819
+P0819.jpg,tesseract_psm7_whitelist,test,seen,viset,vi Of,,0.5136
+P0820.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Neura,,0.5206
+P0821.jpg,tesseract_psm7_whitelist,test,seen,Barbit,Giri,,0.5608
+P0822.jpg,tesseract_psm7_whitelist,test,unseen,geolan,defo,,0.4797
+P0823.jpg,tesseract_psm7_whitelist,test,seen,Novelon lite,oval li,,0.5304
+P0824.jpg,tesseract_psm7_whitelist,test,seen,Seclo,Solo,,0.471
+P0825.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Neuro,,0.4735
+P0826.jpg,tesseract_psm7_whitelist,test,seen,Calbo,Calba,,0.4533
+P0827.jpg,tesseract_psm7_whitelist,test,seen,Naprox,Nap,,0.4754
+P0828.jpg,tesseract_psm7_whitelist,test,seen,Flugal,Fugil,,0.487
+P0829.jpg,tesseract_psm7_whitelist,test,seen,Lecor,Ula,,0.4764
+P0830.jpg,tesseract_psm7_whitelist,test,seen,Amitip,Pn,,0.5054
+P0831.jpg,tesseract_psm7_whitelist,test,unseen,epitra,Galha,,0.5009
+P0832.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,Fol,,0.4802
+P0833.jpg,tesseract_psm7_whitelist,test,seen,Calboral,bobo,,0.4815
+P0834.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Now,,0.4258
+P0835.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nuvo,,0.4702
+P0836.jpg,tesseract_psm7_whitelist,test,seen,Acliz Plus,Cully,,0.4642
+P0837.jpg,tesseract_psm7_whitelist,test,unseen,geolan,tyhn,,0.4554
+P0838.jpg,tesseract_psm7_whitelist,test,seen,Fenix-v,leriy Vv,,0.4878
+P0839.jpg,tesseract_psm7_whitelist,test,seen,Calboral-DX,Calon oh,,0.4944
+P0840.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Ne NEA,,0.5218
+P0841.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nuys,,0.4874
+P0842.jpg,tesseract_psm7_whitelist,test,unseen,Combicid,Cnt,,0.4656
+P0843.jpg,tesseract_psm7_whitelist,test,seen,Ointment,CNN,,0.4742
+P0844.jpg,tesseract_psm7_whitelist,test,seen,Rupa,Rupa,,0.4718
+P0845.jpg,tesseract_psm7_whitelist,test,unseen,Fungidal,,,0.4477
+P0846.jpg,tesseract_psm7_whitelist,test,unseen,demelon,Dent,,0.4289
+P0847.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Noxum,,0.4415
+P0848.jpg,tesseract_psm7_whitelist,test,seen,Flugal,Fuga,,0.4684
+P0849.jpg,tesseract_psm7_whitelist,test,seen,Dekalin,Dekalin,,0.4753
+P0850.jpg,tesseract_psm7_whitelist,test,seen,Lecor,LU,,0.4999
+P0851.jpg,tesseract_psm7_whitelist,test,seen,Amitip,Hint,,0.4653
+P0852.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nur,,0.4945
+P0853.jpg,tesseract_psm7_whitelist,test,unseen,calcor,Calli,,0.4722
+P0854.jpg,tesseract_psm7_whitelist,test,seen,Calboral,dalboral,,0.5001
+P0855.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,Folin,,0.4867
+P0856.jpg,tesseract_psm7_whitelist,test,seen,Esprazo,bypato,,0.4743
+P0857.jpg,tesseract_psm7_whitelist,test,seen,Algin,Aig,,0.4799
+P0858.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nua,,0.4796
+P0859.jpg,tesseract_psm7_whitelist,test,unseen,Algin Plus,uf,,0.4985
+P0860.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,lu,,0.458
+P0861.jpg,tesseract_psm7_whitelist,test,seen,Calboral,lbat,,0.4715
+P0862.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,slain,,0.5576
+P0863.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Nenu,,0.5171
+P0864.jpg,tesseract_psm7_whitelist,test,seen,Algin,age,,0.4801
+P0865.jpg,tesseract_psm7_whitelist,test,seen,zimax,Ling,,0.4669
+P0866.jpg,tesseract_psm7_whitelist,test,seen,Montene,wai,,0.4356
+P0867.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nut,,0.4377
+P0868.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,Lae,,0.4273
+P0869.jpg,tesseract_psm7_whitelist,test,seen,Flugal,Flush,,0.4506
+P0870.jpg,tesseract_psm7_whitelist,test,seen,Dekalin,pa,,0.4507
+P0871.jpg,tesseract_psm7_whitelist,test,seen,Naprox,Nip,,0.4445
+P0872.jpg,tesseract_psm7_whitelist,test,seen,Lecor,On,,0.4389
+P0873.jpg,tesseract_psm7_whitelist,test,seen,Seclo,seus,,0.4517
+P0874.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nuutg,,0.4642
+P0875.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Lalbara,,0.4522
+P0876.jpg,tesseract_psm7_whitelist,test,seen,Amitip,han,,0.4826
+P0877.jpg,tesseract_psm7_whitelist,test,seen,fenix-v,fare,,0.4921
+P0878.jpg,tesseract_psm7_whitelist,test,seen,Calboral-DX,aul,,0.5127
+P0879.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Nou,,0.5006
+P0880.jpg,tesseract_psm7_whitelist,test,unseen,Mups,M4p,,0.5036
+P0881.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,lLne,,0.4904
+P0882.jpg,tesseract_psm7_whitelist,test,seen,zimax,Ling,,0.4615
+P0883.jpg,tesseract_psm7_whitelist,test,seen,Montene,na,,0.5443
+P0884.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,Ci,,0.4724
+P0885.jpg,tesseract_psm7_whitelist,test,seen,gascon,loyua,,0.4744
+P0886.jpg,tesseract_psm7_whitelist,test,unseen,demelon,Deeolot,,0.4535
+P0887.jpg,tesseract_psm7_whitelist,test,seen,Naprox,Abr,,0.4845
+P0888.jpg,tesseract_psm7_whitelist,test,seen,Esprazo,Bsprego,,0.505
+P0889.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Novato,,0.448
+P0890.jpg,tesseract_psm7_whitelist,test,seen,Calboral,alboral,,0.4955
+P0891.jpg,tesseract_psm7_whitelist,test,seen,Amitip,feshp,,0.4995
+P0892.jpg,tesseract_psm7_whitelist,test,unseen,epitra,oxtaa,,0.5677
+P0893.jpg,tesseract_psm7_whitelist,test,unseen,D Cap,Df,,0.4399
+P0894.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Calbovl,,0.4729
+P0895.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,Fale,,0.487
+P0896.jpg,tesseract_psm7_whitelist,test,seen,Nexe mups,Kew,,0.5062
+P0897.jpg,tesseract_psm7_whitelist,test,seen,Algin,Aide N,,0.464
+P0898.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Nuc,,0.449
+P0899.jpg,tesseract_psm7_whitelist,test,seen,Barbit,Bisa,,0.4757
+P0900.jpg,tesseract_psm7_whitelist,test,seen,gascon,Uno,,0.4857
+P0901.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,hho,,0.4647
+P0902.jpg,tesseract_psm7_whitelist,test,unseen,Normen,Norrmgny,,0.4593
+P0903.jpg,tesseract_psm7_whitelist,test,unseen,AC PR,AYR,,0.4384
+P0904.jpg,tesseract_psm7_whitelist,test,seen,Seclo,52,,0.4571
+P0905.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Niue,,0.4649
+P0906.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Cabot,,0.464
+P0907.jpg,tesseract_psm7_whitelist,test,seen,Amitip,Arnipb,,0.4763
+P0908.jpg,tesseract_psm7_whitelist,test,unseen,epitra,Bottra,,0.5117
+P0909.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,olin,,0.5003
+P0910.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Uulloral,,0.4708
+P0911.jpg,tesseract_psm7_whitelist,test,seen,Esprazo,Esprtidn,,0.479
+P0912.jpg,tesseract_psm7_whitelist,test,seen,Algin,ath,,0.4444
+P0913.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Noun,,0.469
+P0914.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,wh,,0.4765
+P0915.jpg,tesseract_psm7_whitelist,test,seen,Desolon,Deualo,,0.4728
+P0916.jpg,tesseract_psm7_whitelist,test,seen,Seclo,sorb,,0.5056
+P0917.jpg,tesseract_psm7_whitelist,test,seen,Naprox,Ae,,0.5168
+P0918.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Nata,,0.447
+P0919.jpg,tesseract_psm7_whitelist,test,seen,Calboral,calbined,,0.4853
+P0920.jpg,tesseract_psm7_whitelist,test,seen,Amitip,Grup,,0.4682
+P0921.jpg,tesseract_psm7_whitelist,test,unseen,Epitra,bpctta,,0.5161
+P0922.jpg,tesseract_psm7_whitelist,test,seen,Flugal,,,0.4737
+P0923.jpg,tesseract_psm7_whitelist,test,seen,Lecor,LUpy,,0.498
+P0924.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,fol,,0.4469
+P0925.jpg,tesseract_psm7_whitelist,test,seen,Calboral,eyo,,0.4937
+P0926.jpg,tesseract_psm7_whitelist,test,seen,Nexum,owe,,0.5101
+P0927.jpg,tesseract_psm7_whitelist,test,seen,Algin,a gun,,0.4728
+P0928.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Neary,,0.4757
+P0929.jpg,tesseract_psm7_whitelist,test,unseen,Gestrenol,Lure,,0.4605
+P0930.jpg,tesseract_psm7_whitelist,test,seen,Fenix-v,Pane,,0.52
+P0931.jpg,tesseract_psm7_whitelist,test,seen,Calboral DX,talon,,0.4721
+P0932.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Nbtum,,0.5142
+P0933.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Nout,,0.4914
+P0934.jpg,tesseract_psm7_whitelist,test,unseen,Bukof,Bardat,,0.4686
+P0935.jpg,tesseract_psm7_whitelist,test,seen,Microgest,Nj Cu,,0.4853
+P0936.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,Palerin,,0.4665
+P0937.jpg,tesseract_psm7_whitelist,test,seen,calboral,Cllborel,,0.4558
+P0938.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Nae,,0.4827
+P0939.jpg,tesseract_psm7_whitelist,test,seen,Algin,Al gun,,0.4709
+P0940.jpg,tesseract_psm7_whitelist,test,unseen,Neuro,Noun,,0.4814
+P0941.jpg,tesseract_psm7_whitelist,test,seen,Acliz Plus,Halal,,0.4343
+P0942.jpg,tesseract_psm7_whitelist,test,unseen,geolan,Gunn,,0.5236
+P0943.jpg,tesseract_psm7_whitelist,test,unseen,demelon,Demlpn,,0.4684
+P0944.jpg,tesseract_psm7_whitelist,test,seen,Flugal,le,,0.5028
+P0945.jpg,tesseract_psm7_whitelist,test,seen,Nexum,low,,0.5115
+P0946.jpg,tesseract_psm7_whitelist,test,seen,Naprox,Nuproy,,0.4977
+P0947.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Nour,,0.4503
+P0948.jpg,tesseract_psm7_whitelist,test,seen,calboral,Lillie,,0.4749
+P0949.jpg,tesseract_psm7_whitelist,test,unseen,Epitra,bpeprti,,0.4778
+P0950.jpg,tesseract_psm7_whitelist,test,seen,Amitip,Aositd,,0.4126
+P0951.jpg,tesseract_psm7_whitelist,test,unseen,Fenix,For,,0.4583
+P0952.jpg,tesseract_psm7_whitelist,test,seen,Calboral-DX,tbe,,0.4658
+P0953.jpg,tesseract_psm7_whitelist,test,seen,Esprazo,Bynato,,0.4404
+P0954.jpg,tesseract_psm7_whitelist,test,seen,Algin,Agen,,0.464
+P0955.jpg,tesseract_psm7_whitelist,test,seen,Neuro-B,,,0.4375
+P0956.jpg,tesseract_psm7_whitelist,test,unseen,?icrogent,Miu,,0.468
+P0957.jpg,tesseract_psm7_whitelist,test,unseen,Nystat,Night,,0.4591
+P0958.jpg,tesseract_psm7_whitelist,test,seen,ESCilex,Son,,0.4768
+P0959.jpg,tesseract_psm7_whitelist,test,seen,Escilex,ELtlep,,0.4497
+P0960.jpg,tesseract_psm7_whitelist,test,seen,Tryptin,i fh,,0.4444
+P0961.jpg,tesseract_psm7_whitelist,test,seen,Nexum,bev,,0.5082
+P0962.jpg,tesseract_psm7_whitelist,test,seen,Xyril,yyv,,0.4622
+P0963.jpg,tesseract_psm7_whitelist,test,unseen,Cantilid,tghid,,0.469
+P0964.jpg,tesseract_psm7_whitelist,test,seen,calboral,Lgl,,0.4794
+P0965.jpg,tesseract_psm7_whitelist,test,unseen,Farofew,fee,,0.4982
+P0966.jpg,tesseract_psm7_whitelist,test,unseen,Malucan,Mla,,0.4514
+P0967.jpg,tesseract_psm7_whitelist,test,seen,Esprazo,met,,0.4675
+P0968.jpg,tesseract_psm7_whitelist,test,seen,reelife,bth,,0.4841
+P0969.jpg,tesseract_psm7_whitelist,test,unseen,lufilox,Lbley,,0.4971
+P0970.jpg,tesseract_psm7_whitelist,test,seen,Avolac,Aue,,0.5015
+P0971.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Dah,,0.507
+P0972.jpg,tesseract_psm7_whitelist,test,unseen,Deuxil,pon,,0.4548
+P0973.jpg,tesseract_psm7_whitelist,test,unseen,Nystat,Nyght,,0.4729
+P0974.jpg,tesseract_psm7_whitelist,test,unseen,Setra,an,,0.4768
+P0975.jpg,tesseract_psm7_whitelist,test,seen,Escilex,eLtlep,,0.4494
+P0976.jpg,tesseract_psm7_whitelist,test,seen,Tryptin,Ty,,0.4329
+P0977.jpg,tesseract_psm7_whitelist,test,seen,Nexum,Neo,,0.4778
+P0978.jpg,tesseract_psm7_whitelist,test,seen,Don A,dowd,,0.5394
+P0979.jpg,tesseract_psm7_whitelist,test,seen,Xinc,Yiinc,,0.4676
+P0980.jpg,tesseract_psm7_whitelist,test,unseen,Zovia,ov,,0.5079
+P0981.jpg,tesseract_psm7_whitelist,test,seen,Zymet Pro,aye,,0.5068
+P0982.jpg,tesseract_psm7_whitelist,test,seen,algin,Ht i,,0.5519
+P0983.jpg,tesseract_psm7_whitelist,test,seen,Paloxi,Alex,,0.5107
+P0984.jpg,tesseract_psm7_whitelist,test,seen,finix,fn,,0.517
+P0985.jpg,tesseract_psm7_whitelist,test,seen,cefotil,,,0.4603
+P0986.jpg,tesseract_psm7_whitelist,test,seen,FLAMEX,FLAMES,,0.4472
+P0987.jpg,tesseract_psm7_whitelist,test,unseen,Bilon,,,0.4911
+P0988.jpg,tesseract_psm7_whitelist,test,seen,sergel,,,0.4643
+P0989.jpg,tesseract_psm7_whitelist,test,unseen,Bartrocin,Crifroun,,0.4888
+P0990.jpg,tesseract_psm7_whitelist,test,seen,ointment,,,0.5063
+P0991.jpg,tesseract_psm7_whitelist,test,unseen,viodin,V ibd in,,0.4876
+P0992.jpg,tesseract_psm7_whitelist,test,unseen,mouthwash,tn,,0.4827
+P0993.jpg,tesseract_psm7_whitelist,test,seen,Bislol,ysif,,0.4686
+P0994.jpg,tesseract_psm7_whitelist,test,seen,Ecosprin,ali,,0.4737
+P0995.jpg,tesseract_psm7_whitelist,test,unseen,zithrox,olny,,0.4693
+P0996.jpg,tesseract_psm7_whitelist,test,seen,m-lucas,able,,0.5121
+P0997.jpg,tesseract_psm7_whitelist,test,unseen,Dophylin,dyPifbse,,0.4802
+P0998.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,Awan,,0.4746
+P0999.jpg,tesseract_psm7_whitelist,test,seen,sergel,Hegeh,,0.4539
+P1000.jpg,tesseract_psm7_whitelist,test,unseen,celebrex,Ulphy,,0.4764
+P1001.jpg,tesseract_psm7_whitelist,test,unseen,Fusid,ty Oe,,0.4942
+P1002.jpg,tesseract_psm7_whitelist,test,seen,Vildamet,holame,,0.4972
+P1003.jpg,tesseract_psm7_whitelist,test,unseen,Emazid,frail,,0.4913
+P1004.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Jone,,0.4836
+P1005.jpg,tesseract_psm7_whitelist,test,seen,algin,boil,,0.5063
+P1006.jpg,tesseract_psm7_whitelist,test,unseen,gaviflux,bit,,0.5281
+P1007.jpg,tesseract_psm7_whitelist,test,seen,uliv,ulv,,0.4761
+P1008.jpg,tesseract_psm7_whitelist,test,unseen,prolix,fobs,,0.5179
+P1009.jpg,tesseract_psm7_whitelist,test,seen,Zymet,dma,,0.4431
+P1010.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Deyo,,0.5097
+P1011.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,Dew,,0.4753
+P1012.jpg,tesseract_psm7_whitelist,test,unseen,gaviflux,fail,,0.476
+P1013.jpg,tesseract_psm7_whitelist,test,unseen,Bislol 5,Aull,,0.5015
+P1014.jpg,tesseract_psm7_whitelist,test,seen,M-lucas,at C,,0.4595
+P1015.jpg,tesseract_psm7_whitelist,test,seen,ginoba,Gnobe,,0.5019
+P1016.jpg,tesseract_psm7_whitelist,test,unseen,moxilin,mM Buln,,0.4955
+P1017.jpg,tesseract_psm7_whitelist,test,seen,vergon,ie,,0.509
+P1018.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,jor,,0.4868
+P1019.jpg,tesseract_psm7_whitelist,test,seen,m-lucas,Adc,,0.4841
+P1020.jpg,tesseract_psm7_whitelist,test,unseen,viglimet,,,0.4686
+P1021.jpg,tesseract_psm7_whitelist,test,seen,Emlidus,bol,,0.5054
+P1022.jpg,tesseract_psm7_whitelist,test,unseen,nutrifil,rel,,0.5838
+P1023.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Diode,,0.4798
+P1024.jpg,tesseract_psm7_whitelist,test,unseen,Escolex,es,,0.5388
+P1025.jpg,tesseract_psm7_whitelist,test,seen,Revocit,ful,,0.5021
+P1026.jpg,tesseract_psm7_whitelist,test,unseen,Coralcal,iyo,,0.466
+P1027.jpg,tesseract_psm7_whitelist,test,seen,maxpro,poxl,,0.4504
+P1028.jpg,tesseract_psm7_whitelist,test,seen,Neuroxen,we,,0.4311
+P1029.jpg,tesseract_psm7_whitelist,test,unseen,drise,ye,,0.4727
+P1030.jpg,tesseract_psm7_whitelist,test,seen,m-lucas,Mehlon,,0.4912
+P1031.jpg,tesseract_psm7_whitelist,test,seen,doxoven,doyoven,,0.4764
+P1032.jpg,tesseract_psm7_whitelist,test,seen,don A,Dow,,0.5092
+P1033.jpg,tesseract_psm7_whitelist,test,seen,Xinc,Kc,,0.4656
+P1034.jpg,tesseract_psm7_whitelist,test,seen,Xyril,xl,,0.4655
+P1035.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Daye,,0.5679
+P1036.jpg,tesseract_psm7_whitelist,test,seen,Revocit,post,,0.4866
+P1037.jpg,tesseract_psm7_whitelist,test,seen,ostocal,itr,,0.4875
+P1038.jpg,tesseract_psm7_whitelist,test,seen,maxpro,pyro,,0.4432
+P1039.jpg,tesseract_psm7_whitelist,test,seen,Algin,fp,,0.4701
+P1040.jpg,tesseract_psm7_whitelist,test,seen,uliv,vw,,0.4653
+P1041.jpg,tesseract_psm7_whitelist,test,unseen,prolix,foly,,0.4765
+P1042.jpg,tesseract_psm7_whitelist,test,seen,Zymet,dame,,0.4661
+P1043.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Doyate,,0.4784
+P1044.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,Dewyil,,0.5121
+P1045.jpg,tesseract_psm7_whitelist,test,unseen,gaviflux,GuepP,,0.4789
+P1046.jpg,tesseract_psm7_whitelist,test,seen,nameton,Nome,,0.4984
+P1047.jpg,tesseract_psm7_whitelist,test,seen,don A,tty,,0.4851
+P1048.jpg,tesseract_psm7_whitelist,test,seen,neuroxen,Norn,,0.4981
+P1049.jpg,tesseract_psm7_whitelist,test,seen,doxoven,lola,,0.5389
+P1050.jpg,tesseract_psm7_whitelist,test,seen,Bislol,Iyihit,,0.4419
+P1051.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Mybe,,0.4338
+P1052.jpg,tesseract_psm7_whitelist,test,seen,Escilex,ra di,,0.4206
+P1053.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,Dey,,0.456
+P1054.jpg,tesseract_psm7_whitelist,test,unseen,Folita 5,els,,0.4361
+P1055.jpg,tesseract_psm7_whitelist,test,seen,Barbit,,,0.4312
+P1056.jpg,tesseract_psm7_whitelist,test,unseen,Pregmos,ne 7,,0.4463
+P1057.jpg,tesseract_psm7_whitelist,test,unseen,progest,poet,,0.4594
+P1058.jpg,tesseract_psm7_whitelist,test,seen,algin,ie,,0.4402
+P1059.jpg,tesseract_psm7_whitelist,test,seen,nexum,yf,,0.454
+P1060.jpg,tesseract_psm7_whitelist,test,seen,algin,Hon,,0.4248
+P1061.jpg,tesseract_psm7_whitelist,test,seen,Asynta,fp Sate,,0.4394
+P1062.jpg,tesseract_psm7_whitelist,test,unseen,napro,Netra,,0.4481
+P1063.jpg,tesseract_psm7_whitelist,test,seen,neuroxen,Nearryean,,0.438
+P1064.jpg,tesseract_psm7_whitelist,test,seen,mig,va,,0.424
+P1065.jpg,tesseract_psm7_whitelist,test,seen,arth,Ath,,0.4172
+P1066.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,Sool,,0.4512
+P1067.jpg,tesseract_psm7_whitelist,test,unseen,zithrox,,,0.4618
+P1068.jpg,tesseract_psm7_whitelist,test,seen,m-lucas,nln,,0.4497
+P1069.jpg,tesseract_psm7_whitelist,test,seen,Cortan,Covfins,,0.4738
+P1070.jpg,tesseract_psm7_whitelist,test,seen,Fenadin,fl,,0.5134
+P1071.jpg,tesseract_psm7_whitelist,test,unseen,combicid,,,0.4708
+P1072.jpg,tesseract_psm7_whitelist,test,seen,nexum,axe,,0.4917
+P1073.jpg,tesseract_psm7_whitelist,test,unseen,Fusid,fy Sid,,0.5165
+P1074.jpg,tesseract_psm7_whitelist,test,seen,neuroxen,Niway,,0.4923
+P1075.jpg,tesseract_psm7_whitelist,test,seen,Calboral,ClbonS,,0.4847
+P1076.jpg,tesseract_psm7_whitelist,test,seen,mig,cee,,0.5802
+P1077.jpg,tesseract_psm7_whitelist,test,unseen,methomol,MehyuS,,0.6123
+P1078.jpg,tesseract_psm7_whitelist,test,unseen,Neugalin,,,0.726
+P1079.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Jone,,0.7681
+P1080.jpg,tesseract_psm7_whitelist,test,unseen,Flexi,read,,0.7449
+P1081.jpg,tesseract_psm7_whitelist,test,seen,m-lucas,le,,0.591
+P1082.jpg,tesseract_psm7_whitelist,test,seen,arth,Ayty,,0.6082
+P1083.jpg,tesseract_psm7_whitelist,test,seen,neuroxen,Naetid,,0.5826
+P1084.jpg,tesseract_psm7_whitelist,test,unseen,nabumet,Ntchoeh,,0.5509
+P1085.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Dente,,0.5616
+P1086.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,Dos,,0.5604
+P1087.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Pratt,,0.5608
+P1088.jpg,tesseract_psm7_whitelist,test,unseen,folive,fle,,0.563
+P1089.jpg,tesseract_psm7_whitelist,test,unseen,nystat,Ny,,0.6154
+P1090.jpg,tesseract_psm7_whitelist,test,seen,Zymef,LH,,0.5358
+P1091.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Duck,,0.5429
+P1092.jpg,tesseract_psm7_whitelist,test,seen,Escilex,6p,,0.5759
+P1093.jpg,tesseract_psm7_whitelist,test,seen,Asynta,Nok,,0.493
+P1094.jpg,tesseract_psm7_whitelist,test,seen,Beklo,Bele,,0.4838
+P1095.jpg,tesseract_psm7_whitelist,test,seen,neuroxen,Nluroyend,,0.4612
+P1096.jpg,tesseract_psm7_whitelist,test,seen,Napa,lend,,0.4447
+P1097.jpg,tesseract_psm7_whitelist,test,seen,Zimax,leben,,0.4627
+P1098.jpg,tesseract_psm7_whitelist,test,seen,Dexter,Durohet,,0.4748
+P1099.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,Jeo,,0.4644
+P1100.jpg,tesseract_psm7_whitelist,test,seen,mig,ea,,0.4978
+P1101.jpg,tesseract_psm7_whitelist,test,unseen,Folzin,wfeli,,0.4823
+P1102.jpg,tesseract_psm7_whitelist,test,seen,Calboral,Oalboral,,0.4883
+P1103.jpg,tesseract_psm7_whitelist,test,seen,Nexe Mups,Num,,0.4713
+P1104.jpg,tesseract_psm7_whitelist,test,seen,Neuro B,Nuoyyea,,0.4758
+P1105.jpg,tesseract_psm7_whitelist,test,seen,Napa,Nuh,,0.4941
+P1106.jpg,tesseract_psm7_whitelist,test,seen,Zimax,Ling,,0.509
+P1107.jpg,tesseract_psm7_whitelist,test,seen,Montelon,tiie,,0.5061
+P1108.jpg,tesseract_psm7_whitelist,test,unseen,Revital,Pay,,0.4774
+P1109.jpg,tesseract_psm7_whitelist,test,unseen,gestrenol,hy,,0.5059
+P1110.jpg,tesseract_psm7_whitelist,test,seen,maxrin,Map,,0.4881
+P1111.jpg,tesseract_psm7_whitelist,test,unseen,Bislol 5,sie f,,0.4315
+P1112.jpg,tesseract_psm7_whitelist,test,seen,neurolin,Ao,,0.4249
+P1113.jpg,tesseract_psm7_whitelist,test,seen,neuroxen,Nw,,0.4756
+P1114.jpg,tesseract_psm7_whitelist,test,unseen,Denixil,winlaf,,0.5006
+P1115.jpg,tesseract_psm7_whitelist,test,unseen,Lubilax,Iulhy4,,0.4496

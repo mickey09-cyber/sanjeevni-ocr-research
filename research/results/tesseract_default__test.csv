@@ -1,0 +1,1157 @@
+image_id,model,split,slice,ref,pred,confidence,seconds
+P0001.jpg,tesseract_default,test,unseen,Nexcital,Neventul,,38.4474
+P0002.jpg,tesseract_default,test,unseen,Inderen,"Indeve,",,0.5378
+P0003.jpg,tesseract_default,test,seen,Indever,Indeven,,0.8371
+P0004.jpg,tesseract_default,test,unseen,Losita,"Losit,",,0.7569
+P0005.jpg,tesseract_default,test,seen,Rivotril,Roi,,0.9391
+P0006.jpg,tesseract_default,test,seen,Asynta,fl\wh,,1.0883
+P0007.jpg,tesseract_default,test,seen,Napa,,,1.1315
+P0008.jpg,tesseract_default,test,unseen,Econate,Eton,,1.5242
+P0009.jpg,tesseract_default,test,unseen,Exeptim,heli,,1.0681
+P0010.jpg,tesseract_default,test,seen,Napa,,,1.1198
+P0011.jpg,tesseract_default,test,seen,Kacin,"Kattn,",,1.1204
+P0012.jpg,tesseract_default,test,unseen,Lubilay,,,1.5854
+P0013.jpg,tesseract_default,test,unseen,T-Cef,,,1.6797
+P0014.jpg,tesseract_default,test,seen,Algin,pt TA,,1.495
+P0015.jpg,tesseract_default,test,seen,Dexter,Jyh,,4.4833
+P0016.jpg,tesseract_default,test,seen,Escilex,sda,,5.4246
+P0017.jpg,tesseract_default,test,unseen,Traxy 500,hry,,6.2013
+P0018.jpg,tesseract_default,test,unseen,Setra,"betty,",,5.1779
+P0019.jpg,tesseract_default,test,seen,HPR DS,Hops,,6.507
+P0020.jpg,tesseract_default,test,unseen,palpitation,,,2.4542
+P0021.jpg,tesseract_default,test,seen,Napa,Cave,,1.5444
+P0022.jpg,tesseract_default,test,seen,Kacin,put,,2.016
+P0023.jpg,tesseract_default,test,seen,Zimax,Nd,,1.5774
+P0024.jpg,tesseract_default,test,seen,Dexter,de,,1.1246
+P0025.jpg,tesseract_default,test,unseen,Panied,yar,,1.1875
+P0026.jpg,tesseract_default,test,unseen,Nimens,,,0.9374
+P0027.jpg,tesseract_default,test,unseen,Elija,Nooo),,1.0762
+P0028.jpg,tesseract_default,test,seen,Comet,fly,,0.845
+P0029.jpg,tesseract_default,test,unseen,bengel,timp,,0.8105
+P0030.jpg,tesseract_default,test,unseen,Relvis,,,1.0724
+P0031.jpg,tesseract_default,test,unseen,Medroxy,(us,,0.9912
+P0032.jpg,tesseract_default,test,unseen,myosit,na,,0.979
+P0033.jpg,tesseract_default,test,seen,Furocef,ri,,0.9397
+P0034.jpg,tesseract_default,test,unseen,Torat,fur ott,,0.8626
+P0035.jpg,tesseract_default,test,unseen,Dextal,Tonnt,,0.8535
+P0036.jpg,tesseract_default,test,seen,Thyrox,Dove,,0.9385
+P0037.jpg,tesseract_default,test,unseen,Voligel,,,0.9425
+P0038.jpg,tesseract_default,test,unseen,Sandin,pu!,,0.9129
+P0039.jpg,tesseract_default,test,seen,Paloxi,Sardin:,,0.9605
+P0040.jpg,tesseract_default,test,seen,Domin,,,0.9311
+P0041.jpg,tesseract_default,test,seen,Sergel,Domin,,0.8812
+P0042.jpg,tesseract_default,test,seen,HPR DS,bend,,1.1823
+P0043.jpg,tesseract_default,test,unseen,Nitrofur,(ins,,0.7635
+P0044.jpg,tesseract_default,test,seen,Doxycap,sie!,,0.7895
+P0045.jpg,tesseract_default,test,unseen,???,,,0.7297
+P0046.jpg,tesseract_default,test,seen,Omep,Xp4,,0.7829
+P0047.jpg,tesseract_default,test,seen,Doxycap,,,0.7219
+P0048.jpg,tesseract_default,test,unseen,Robac,yout,,0.7538
+P0049.jpg,tesseract_default,test,seen,Omep,pol,,0.7511
+P0050.jpg,tesseract_default,test,seen,CORTAN,pmep,,0.807
+P0051.jpg,tesseract_default,test,seen,VASCO,Chin,,0.8164
+P0052.jpg,tesseract_default,test,unseen,Losectil,,,0.7502
+P0053.jpg,tesseract_default,test,seen,Paloxi,,,0.7521
+P0054.jpg,tesseract_default,test,unseen,Precabil,il an,,0.8257
+P0055.jpg,tesseract_default,test,unseen,Fougest,,,1.1288
+P0056.jpg,tesseract_default,test,seen,Omep,ius,,1.1402
+P0057.jpg,tesseract_default,test,unseen,RUPIN,(uit,,1.3877
+P0058.jpg,tesseract_default,test,seen,FEXO,Ruin,,1.0096
+P0059.jpg,tesseract_default,test,seen,Omep,FEN),,0.982
+P0060.jpg,tesseract_default,test,seen,Maxpro,iu,,0.9257
+P0061.jpg,tesseract_default,test,seen,Sergel,,,0.867
+P0062.jpg,tesseract_default,test,unseen,Disopan,\nhas,,0.8915
+P0063.jpg,tesseract_default,test,seen,Indever,ean,,0.8666
+P0064.jpg,tesseract_default,test,unseen,N-MAX SO,Wy,,0.9423
+P0065.jpg,tesseract_default,test,seen,Sergel,,,0.9788
+P0066.jpg,tesseract_default,test,seen,Domin,,,0.9903
+P0067.jpg,tesseract_default,test,unseen,Profenid Gel,,,0.9494
+P0068.jpg,tesseract_default,test,unseen,Rudi 120,rnb oh,,0.8934
+P0069.jpg,tesseract_default,test,seen,Sergel,Luchhina,,0.9748
+P0070.jpg,tesseract_default,test,unseen,Indever 10,,,1.1056
+P0071.jpg,tesseract_default,test,seen,Etorix,Jodi (10),,1.3031
+P0072.jpg,tesseract_default,test,seen,Traxyl,Mr),,1.1631
+P0073.jpg,tesseract_default,test,unseen,Apeelo,"A
+
+Ihayy'!",,1.2244
+P0074.jpg,tesseract_default,test,seen,myolax,,,1.1531
+P0075.jpg,tesseract_default,test,unseen,Tenocab,,,1.3822
+P0076.jpg,tesseract_default,test,unseen,Mixit,,,1.5495
+P0077.jpg,tesseract_default,test,unseen,Radifil,,,1.4635
+P0078.jpg,tesseract_default,test,seen,Nervion,,,2.0808
+P0079.jpg,tesseract_default,test,seen,Povital,el,,1.8667
+P0080.jpg,tesseract_default,test,seen,Napa,,,1.8059
+P0081.jpg,tesseract_default,test,unseen,Voligel,,,1.0605
+P0082.jpg,tesseract_default,test,unseen,Apeelo,Apel,,0.9202
+P0083.jpg,tesseract_default,test,unseen,Radifil,,,0.9879
+P0084.jpg,tesseract_default,test,seen,Vonocab,Vonteab,,1.1257
+P0085.jpg,tesseract_default,test,seen,Thyrox,,,0.8908
+P0086.jpg,tesseract_default,test,unseen,Voligel,,,1.0916
+P0087.jpg,tesseract_default,test,seen,Etorix,Chorin,,1.379
+P0088.jpg,tesseract_default,test,unseen,Apeelo,Atelo,,1.7752
+P0089.jpg,tesseract_default,test,seen,myolax,pe,,1.2025
+P0090.jpg,tesseract_default,test,seen,Nervion,Nervitn,,1.1183
+P0091.jpg,tesseract_default,test,unseen,Esahil,(ni,,0.9235
+P0092.jpg,tesseract_default,test,seen,Kinate,int,,0.8155
+P0093.jpg,tesseract_default,test,unseen,Frulae,Pole,,0.9575
+P0094.jpg,tesseract_default,test,unseen,Mixit,Mixt,,1.1668
+P0095.jpg,tesseract_default,test,unseen,Radifil,,,0.9499
+P0096.jpg,tesseract_default,test,seen,Nervion,Nay,,0.8999
+P0097.jpg,tesseract_default,test,seen,Povital,Fob,,0.8247
+P0098.jpg,tesseract_default,test,seen,Fylox,blo,,0.8085
+P0099.jpg,tesseract_default,test,seen,Vonocab,Vondeab,,0.8246
+P0100.jpg,tesseract_default,test,seen,Etorix,tari,,0.8732
+P0101.jpg,tesseract_default,test,seen,Telmacal,Tivel,,0.9257
+P0102.jpg,tesseract_default,test,seen,Rosu,Rosin,,0.8106
+P0103.jpg,tesseract_default,test,unseen,Apeelo,hpeele,,0.9561
+P0104.jpg,tesseract_default,test,seen,Myolax,,,0.9293
+P0105.jpg,tesseract_default,test,unseen,Cora DX,"(ng ,",,0.9385
+P0106.jpg,tesseract_default,test,seen,Vonocab,,,0.8126
+P0107.jpg,tesseract_default,test,unseen,Duloxen,buloxun,,0.7899
+P0108.jpg,tesseract_default,test,seen,Fixocard,Braun,,0.8937
+P0109.jpg,tesseract_default,test,unseen,Pregan,Pan,,0.9464
+P0110.jpg,tesseract_default,test,seen,Emep,Emep,,0.9618
+P0111.jpg,tesseract_default,test,unseen,myotax,nye,,0.8959
+P0112.jpg,tesseract_default,test,seen,Napronex,Wan,,0.7591
+P0113.jpg,tesseract_default,test,seen,Avloclav,Ac,,0.8472
+P0114.jpg,tesseract_default,test,unseen,Klobid,,,0.8548
+P0115.jpg,tesseract_default,test,seen,Montelon,Mink,,1.247
+P0116.jpg,tesseract_default,test,seen,Vonocab,\onoh,,0.8843
+P0117.jpg,tesseract_default,test,seen,Napa,,,0.8845
+P0118.jpg,tesseract_default,test,seen,Esohil,Cd,,1.0376
+P0119.jpg,tesseract_default,test,seen,Vonocab,,,0.8956
+P0120.jpg,tesseract_default,test,seen,Kinate,iin,,0.77
+P0121.jpg,tesseract_default,test,unseen,Ulfix,,,0.8899
+P0122.jpg,tesseract_default,test,seen,Montelon,Parke,,1.0148
+P0123.jpg,tesseract_default,test,unseen,Ezylife,"Colt
+(|",,0.9559
+P0124.jpg,tesseract_default,test,unseen,TRD Couture,,,0.7563
+P0125.jpg,tesseract_default,test,seen,Turboclav,Andy,,0.951
+P0126.jpg,tesseract_default,test,seen,Esotid,,,1.2389
+P0127.jpg,tesseract_default,test,unseen,Nortum,,,0.9189
+P0128.jpg,tesseract_default,test,seen,Rupa,Rup,,1.1294
+P0129.jpg,tesseract_default,test,seen,Montelon,,,0.9282
+P0130.jpg,tesseract_default,test,seen,Napa one,,,1.3043
+P0131.jpg,tesseract_default,test,unseen,Apeelo,Aree,,1.479
+P0132.jpg,tesseract_default,test,unseen,Prestal,hah,,1.0171
+P0133.jpg,tesseract_default,test,unseen,Cidex,,,0.9651
+P0134.jpg,tesseract_default,test,seen,Etorix,Chan,,1.1141
+P0135.jpg,tesseract_default,test,seen,Esohil,,,1.0366
+P0136.jpg,tesseract_default,test,seen,Napa one,nv,,0.9256
+P0137.jpg,tesseract_default,test,seen,Nexe,Nyic,,1.0059
+P0138.jpg,tesseract_default,test,seen,Montelon,by 4,,0.8346
+P0139.jpg,tesseract_default,test,unseen,Scluprud,,,0.8821
+P0140.jpg,tesseract_default,test,seen,Synogen,D7 @6),,0.8018
+P0141.jpg,tesseract_default,test,seen,Indever,Tytwe,,0.8042
+P0142.jpg,tesseract_default,test,seen,Xyflo,co,,0.7468
+P0143.jpg,tesseract_default,test,seen,Bilaxe,slay,,0.7128
+P0144.jpg,tesseract_default,test,seen,Dexnaaf,,,0.7894
+P0145.jpg,tesseract_default,test,seen,Xiva,"Xiv
+iN",,1.1773
+P0146.jpg,tesseract_default,test,unseen,Tuspel,“Ta,,0.9766
+P0147.jpg,tesseract_default,test,seen,Clavutil,(lnwhl,,1.2294
+P0148.jpg,tesseract_default,test,unseen,TRD Couture,,,1.1277
+P0149.jpg,tesseract_default,test,unseen,Merthomol,Non,,1.0603
+P0150.jpg,tesseract_default,test,seen,Synogen,RAN,,0.8912
+P0151.jpg,tesseract_default,test,unseen,Neurou,Nout,,1.0562
+P0152.jpg,tesseract_default,test,unseen,Trypt,Wide,,0.992
+P0153.jpg,tesseract_default,test,unseen,Tuspel,dl,,1.0533
+P0154.jpg,tesseract_default,test,unseen,Methox,Mhix,,0.9911
+P0155.jpg,tesseract_default,test,seen,Follison,Fall,,1.5733
+P0156.jpg,tesseract_default,test,seen,Bilaxe,pulp,,3.2241
+P0157.jpg,tesseract_default,test,unseen,Trilock 10,Wink?,,1.5108
+P0158.jpg,tesseract_default,test,seen,Rifagut,iwi,,1.4307
+P0159.jpg,tesseract_default,test,unseen,Costan,(ota,,1.1788
+P0160.jpg,tesseract_default,test,unseen,Levox,Why,,1.4196
+P0161.jpg,tesseract_default,test,seen,Cortan,My ua,,1.5806
+P0162.jpg,tesseract_default,test,unseen,Limbix,Limb,,1.4752
+P0163.jpg,tesseract_default,test,seen,Indever,,,1.132
+P0164.jpg,tesseract_default,test,seen,Xyflo,a,,0.8621
+P0165.jpg,tesseract_default,test,seen,Bilaxe,Mera,,2.9053
+P0166.jpg,tesseract_default,test,seen,Beklo,Bex,,1.4248
+P0167.jpg,tesseract_default,test,unseen,Coragen-D,Ui),,1.0947
+P0168.jpg,tesseract_default,test,unseen,TRD Coutine,ve) uh,,2.0172
+P0169.jpg,tesseract_default,test,unseen,prelics CR,nul IK,,1.0505
+P0170.jpg,tesseract_default,test,seen,Cortan,Corian,,0.8762
+P0171.jpg,tesseract_default,test,unseen,Trilock 10,Ii I),,0.8242
+P0172.jpg,tesseract_default,test,unseen,Brezofil,reat,,1.2669
+P0173.jpg,tesseract_default,test,seen,Dinovo,hus,,0.7035
+P0174.jpg,tesseract_default,test,unseen,Nexemig,"ii
+a",,0.8711
+P0175.jpg,tesseract_default,test,seen,Elodep 5,Coif,,0.6826
+P0176.jpg,tesseract_default,test,seen,Rifagut,,,0.7845
+P0177.jpg,tesseract_default,test,unseen,Itoklav 50,Hokug,,0.7336
+P0178.jpg,tesseract_default,test,unseen,Coragen-D,Wwe,,0.6675
+P0179.jpg,tesseract_default,test,seen,Clavutil,,,0.8101
+P0180.jpg,tesseract_default,test,unseen,ALOS,Als,,0.4235
+P0181.jpg,tesseract_default,test,seen,Cortan,Costa,,0.4796
+P0182.jpg,tesseract_default,test,unseen,Bilax,"Bik
+y",,0.4953
+P0183.jpg,tesseract_default,test,unseen,Trilock,Tr Wa,,0.675
+P0184.jpg,tesseract_default,test,seen,Nexum Mups 20,Nut mi,,0.6279
+P0185.jpg,tesseract_default,test,unseen,ocof,Ke,,0.7605
+P0186.jpg,tesseract_default,test,seen,Dinovo,Dinovo,,0.6884
+P0187.jpg,tesseract_default,test,unseen,Nexemig,igs,,0.4867
+P0188.jpg,tesseract_default,test,unseen,Coragen-D,bh),,0.4657
+P0189.jpg,tesseract_default,test,seen,Neuroxen,ban,,0.619
+P0190.jpg,tesseract_default,test,unseen,Rosuva 5,"“ai
+\",,0.6262
+P0191.jpg,tesseract_default,test,unseen,Termitan,"hl
+l",,0.4053
+P0192.jpg,tesseract_default,test,unseen,Limtab,,,0.3579
+P0193.jpg,tesseract_default,test,seen,Nexum Mups 20,,,0.4352
+P0194.jpg,tesseract_default,test,unseen,Limbix,Limb,,0.4278
+P0195.jpg,tesseract_default,test,unseen,Indever 20,,,0.4351
+P0196.jpg,tesseract_default,test,unseen,Zo.mups 20,"i}
+mi",,0.496
+P0197.jpg,tesseract_default,test,unseen,Mervax,Merv,,0.5471
+P0198.jpg,tesseract_default,test,seen,Beklo,,,1.3117
+P0199.jpg,tesseract_default,test,unseen,Coragen-D,"i
+‘)",,0.8555
+P0200.jpg,tesseract_default,test,seen,Clavutil,Clawhl,,0.3181
+P0201.jpg,tesseract_default,test,unseen,Trilock 10,hike,,0.7328
+P0202.jpg,tesseract_default,test,unseen,Brezofil 200,Bru (w,,0.3304
+P0203.jpg,tesseract_default,test,seen,Beklo,Belo,,0.4253
+P0204.jpg,tesseract_default,test,seen,Rifagut,,,0.4234
+P0205.jpg,tesseract_default,test,unseen,Zo.mups 20,,,0.3382
+P0206.jpg,tesseract_default,test,seen,Ecosprin Plus,ai,,0.3374
+P0207.jpg,tesseract_default,test,unseen,Rosuva 5,Ko ),,0.5438
+P0208.jpg,tesseract_default,test,unseen,Termitan,Jet,,0.3234
+P0209.jpg,tesseract_default,test,unseen,Limtab,Lata,,0.3407
+P0210.jpg,tesseract_default,test,seen,Nexum Mups 20,ina,,0.3251
+P0211.jpg,tesseract_default,test,seen,Clavutil,Clavud|,,0.3179
+P0212.jpg,tesseract_default,test,seen,Zolfin,,,0.3063
+P0213.jpg,tesseract_default,test,seen,Beklo,Boxlo,,0.4036
+P0214.jpg,tesseract_default,test,unseen,Zo.mups 20,,,0.3059
+P0215.jpg,tesseract_default,test,seen,Neuroxen,hv,,0.3381
+P0216.jpg,tesseract_default,test,unseen,TRD Coutine,,,0.3042
+P0217.jpg,tesseract_default,test,unseen,Methomol,Neon,,0.3646
+P0218.jpg,tesseract_default,test,seen,Neuroxen,aa,,0.3168
+P0219.jpg,tesseract_default,test,unseen,Cor algen-D,aa),,0.341
+P0220.jpg,tesseract_default,test,seen,DDR 30,Dy 30,,0.3592
+P0221.jpg,tesseract_default,test,seen,Elodep 5,Gey 8,,0.3737
+P0222.jpg,tesseract_default,test,seen,Itokine,Trolue,,0.4553
+P0223.jpg,tesseract_default,test,unseen,Neuming,Me,,0.406
+P0224.jpg,tesseract_default,test,seen,Rivotril,Riots,,0.4964
+P0225.jpg,tesseract_default,test,unseen,Duoblock,Dusbck,,0.4589
+P0226.jpg,tesseract_default,test,seen,Nexum Mups 20,,,0.344
+P0227.jpg,tesseract_default,test,seen,Clavutil,Clava pil,,0.7292
+P0228.jpg,tesseract_default,test,seen,Itokine,Tout,,0.5931
+P0229.jpg,tesseract_default,test,unseen,Cinaron,Cony,,0.5441
+P0230.jpg,tesseract_default,test,unseen,Zo.mups 20,oo,,0.4
+P0231.jpg,tesseract_default,test,unseen,Atoz,,,0.5737
+P0232.jpg,tesseract_default,test,unseen,Sup. Apelz,,,0.4375
+P0233.jpg,tesseract_default,test,unseen,TRD Coutine,Wed Cuhy,,0.3791
+P0234.jpg,tesseract_default,test,seen,Beklo,Belo,,0.4253
+P0235.jpg,tesseract_default,test,unseen,Coralgue D,,,0.3194
+P0236.jpg,tesseract_default,test,unseen,Zo.mups 20,"dy
+wa",,0.3064
+P0237.jpg,tesseract_default,test,unseen,Ancor 5,hnut’S,,0.3159
+P0238.jpg,tesseract_default,test,unseen,Itolcive 80,thik,,0.4562
+P0239.jpg,tesseract_default,test,seen,Zolfin,20 pu,,0.6411
+P0240.jpg,tesseract_default,test,unseen,Coralgue D,tiv?,,0.8147
+P0241.jpg,tesseract_default,test,unseen,Trilock 10,Wd,,0.7553
+P0242.jpg,tesseract_default,test,unseen,Zo.mups 20,"an
+\",,0.736
+P0243.jpg,tesseract_default,test,unseen,Levox,Lev,,0.6927
+P0244.jpg,tesseract_default,test,seen,Bilan,Alay,,0.6495
+P0245.jpg,tesseract_default,test,unseen,Trilock,Trileck,,0.6362
+P0246.jpg,tesseract_default,test,seen,Ambrox,Anibrox,,1.1037
+P0247.jpg,tesseract_default,test,seen,Nexum Mups 20,hana,,0.7192
+P0248.jpg,tesseract_default,test,seen,Texit,tent,,0.551
+P0249.jpg,tesseract_default,test,unseen,Esomand,ES,,0.5625
+P0250.jpg,tesseract_default,test,seen,Rolac,,,0.3711
+P0251.jpg,tesseract_default,test,unseen,Max dol,lad,,0.5062
+P0252.jpg,tesseract_default,test,unseen,Bromen,Dyn,,0.4266
+P0253.jpg,tesseract_default,test,seen,Nexum Mups 20,,,0.435
+P0254.jpg,tesseract_default,test,seen,Macrobac,,,0.5033
+P0255.jpg,tesseract_default,test,unseen,Periodontitis,ul,,0.6265
+P0256.jpg,tesseract_default,test,seen,clavutil,Clout,,0.5026
+P0257.jpg,tesseract_default,test,unseen,Esover,,,0.6138
+P0258.jpg,tesseract_default,test,seen,Rolac,,,0.5622
+P0259.jpg,tesseract_default,test,unseen,Lestarin,,,0.5553
+P0260.jpg,tesseract_default,test,seen,clavutil,Hirt,,0.9297
+P0261.jpg,tesseract_default,test,seen,Esmax,Pata,,1.1033
+P0262.jpg,tesseract_default,test,seen,Renova,in (No,,1.9658
+P0263.jpg,tesseract_default,test,seen,Maxsulin,it,,1.8464
+P0264.jpg,tesseract_default,test,unseen,Brezofil,,,2.6251
+P0265.jpg,tesseract_default,test,unseen,Adovas,Fides,,2.1583
+P0266.jpg,tesseract_default,test,seen,Monfast,ith,,2.1079
+P0267.jpg,tesseract_default,test,seen,Texit,exit,,1.5948
+P0268.jpg,tesseract_default,test,unseen,Esover,Eso,,0.8304
+P0269.jpg,tesseract_default,test,unseen,Fixcef Plus,,,0.914
+P0270.jpg,tesseract_default,test,seen,Nexum Mups 20,Moh,,0.8185
+P0271.jpg,tesseract_default,test,seen,Texit,owt,,0.7612
+P0272.jpg,tesseract_default,test,unseen,Alfix,fiji,,1.3451
+P0273.jpg,tesseract_default,test,seen,Monfast,uy,,1.1262
+P0274.jpg,tesseract_default,test,unseen,Neopenem,,,1.3251
+P0275.jpg,tesseract_default,test,seen,Dexter,,,1.6054
+P0276.jpg,tesseract_default,test,unseen,Emprelina,linh,,1.4658
+P0277.jpg,tesseract_default,test,seen,Maxsulin,"i yi""",,2.0327
+P0278.jpg,tesseract_default,test,unseen,Rolip,pul?,,1.481
+P0279.jpg,tesseract_default,test,seen,Clonapex,twat,,0.7593
+P0280.jpg,tesseract_default,test,seen,Denvar,fenvor,,0.9209
+P0281.jpg,tesseract_default,test,seen,Nexe,Nexe,,0.7145
+P0282.jpg,tesseract_default,test,seen,Flux,Fle,,0.7567
+P0283.jpg,tesseract_default,test,seen,Filmet,net,,0.7395
+P0284.jpg,tesseract_default,test,unseen,??r??,Tune,,0.7735
+P0285.jpg,tesseract_default,test,unseen,??r??,Tuto,,0.8761
+P0286.jpg,tesseract_default,test,seen,Fixgut,Figs,,0.9233
+P0287.jpg,tesseract_default,test,seen,Clonapex,yt!,,0.7613
+P0288.jpg,tesseract_default,test,seen,Ceevit,Peeut,,0.7854
+P0289.jpg,tesseract_default,test,unseen,Rafino Forte,,,0.7362
+P0290.jpg,tesseract_default,test,seen,Voltalin,,,0.7547
+P0291.jpg,tesseract_default,test,unseen,BONID,oni,,0.7535
+P0292.jpg,tesseract_default,test,seen,Avolac,emi,,0.6767
+P0293.jpg,tesseract_default,test,seen,Xinc B,vung,,0.7292
+P0294.jpg,tesseract_default,test,seen,Nexum Mups 20,,,0.6525
+P0295.jpg,tesseract_default,test,seen,Texit,aepit,,0.8973
+P0296.jpg,tesseract_default,test,seen,Fixgut,jwner,,0.7074
+P0297.jpg,tesseract_default,test,seen,Nexe,Next,,0.7363
+P0298.jpg,tesseract_default,test,unseen,Alc,,,0.9034
+P0299.jpg,tesseract_default,test,seen,Indo,,,0.9389
+P0300.jpg,tesseract_default,test,seen,Nexe,Nee,,0.8054
+P0301.jpg,tesseract_default,test,unseen,Seko,,,0.6445
+P0302.jpg,tesseract_default,test,seen,Nexe,,,0.6583
+P0303.jpg,tesseract_default,test,unseen,Zolivox,Aolvg,,0.7155
+P0304.jpg,tesseract_default,test,seen,Renova,Rentyy,,0.8514
+P0305.jpg,tesseract_default,test,seen,Fixgut,Fim,,0.7617
+P0306.jpg,tesseract_default,test,seen,Alcet,Alec,,0.9804
+P0307.jpg,tesseract_default,test,seen,Spilac,Spilae,,1.5168
+P0308.jpg,tesseract_default,test,seen,Avolac,Aolae,,1.5726
+P0309.jpg,tesseract_default,test,unseen,Abicon,"°
+on",,0.9509
+P0310.jpg,tesseract_default,test,seen,Xyflo,,,0.5994
+P0311.jpg,tesseract_default,test,unseen,Kindial-D,Kadi,,0.6603
+P0312.jpg,tesseract_default,test,unseen,Hemofir FZ,Hema Fa,,0.5896
+P0313.jpg,tesseract_default,test,unseen,Brodin,Brodh,,0.5393
+P0314.jpg,tesseract_default,test,unseen,Gestrenol,fc,,0.5412
+P0315.jpg,tesseract_default,test,unseen,Feup,fang,,0.5536
+P0316.jpg,tesseract_default,test,seen,Ossica,Ossie,,0.6082
+P0317.jpg,tesseract_default,test,seen,Esohil,(A,,0.5873
+P0318.jpg,tesseract_default,test,seen,Bilaxe,Cane,,0.561
+P0319.jpg,tesseract_default,test,unseen,mixit,itt,,0.626
+P0320.jpg,tesseract_default,test,seen,Vonocab,\euh,,0.7344
+P0321.jpg,tesseract_default,test,unseen,Itogut,Tat,,0.7252
+P0322.jpg,tesseract_default,test,seen,Syrup,,,0.6863
+P0323.jpg,tesseract_default,test,seen,Etorix,(| OTK,,0.7695
+P0324.jpg,tesseract_default,test,unseen,Ezytake,"£2 Ne
+ah",,0.6202
+P0325.jpg,tesseract_default,test,seen,Bilaxe,Olay,,0.5499
+P0326.jpg,tesseract_default,test,unseen,Palonron,Palo,,0.579
+P0327.jpg,tesseract_default,test,seen,Vonocab,Vann,,0.5278
+P0328.jpg,tesseract_default,test,seen,kinate,ind,,0.5645
+P0329.jpg,tesseract_default,test,unseen,Gintabac,,,0.5263
+P0330.jpg,tesseract_default,test,unseen,Tuspel,“Tad,,0.4935
+P0331.jpg,tesseract_default,test,unseen,Telmocal,Tn,,0.4856
+P0332.jpg,tesseract_default,test,unseen,mixit,(Myxt,,0.4989
+P0333.jpg,tesseract_default,test,unseen,Rodiflex,,,0.4195
+P0334.jpg,tesseract_default,test,unseen,Napxon,,,0.4342
+P0335.jpg,tesseract_default,test,seen,Dexnaaf,,,0.4377
+P0336.jpg,tesseract_default,test,seen,Bilaxe,sl,,0.5238
+P0337.jpg,tesseract_default,test,seen,Esohil,Geld,,0.4468
+P0338.jpg,tesseract_default,test,seen,Vonocab,ann,,0.4464
+P0339.jpg,tesseract_default,test,seen,Ruchigold,Ruial,,0.4266
+P0340.jpg,tesseract_default,test,unseen,Ciponaal,"(
+\pronod",,0.4801
+P0341.jpg,tesseract_default,test,unseen,Azibact,paboe,,0.4921
+P0342.jpg,tesseract_default,test,seen,Vonocab,Vanpeab,,0.4421
+P0343.jpg,tesseract_default,test,unseen,Eylox,,,0.4338
+P0344.jpg,tesseract_default,test,seen,Montelon,Meth,,0.4318
+P0345.jpg,tesseract_default,test,seen,Napa,Nopa,,0.4365
+P0346.jpg,tesseract_default,test,unseen,Neopem,Ne fen,,0.4459
+P0347.jpg,tesseract_default,test,unseen,Napxon,Nopyat,,0.4542
+P0348.jpg,tesseract_default,test,seen,Xiva,"Xi
+ts",,0.4677
+P0349.jpg,tesseract_default,test,seen,xyflo,,,0.4331
+P0350.jpg,tesseract_default,test,seen,Esohil,C seh,,0.4897
+P0351.jpg,tesseract_default,test,seen,Kinate,nk,,0.4439
+P0352.jpg,tesseract_default,test,unseen,Alben,Alben,,0.4383
+P0353.jpg,tesseract_default,test,seen,Bilaxe,(aye,,0.4588
+P0354.jpg,tesseract_default,test,seen,Vonocab,\/anaeab,,0.4614
+P0355.jpg,tesseract_default,test,unseen,Sponocid,,,0.4935
+P0356.jpg,tesseract_default,test,seen,Texit,Texit,,0.4404
+P0357.jpg,tesseract_default,test,unseen,Katomor,Kon,,0.4415
+P0358.jpg,tesseract_default,test,unseen,Purtisol,pi,,0.4377
+P0359.jpg,tesseract_default,test,seen,Monas,yay ns,,0.4638
+P0360.jpg,tesseract_default,test,unseen,Normant,ua,,0.418
+P0361.jpg,tesseract_default,test,seen,Loxodol,Lia,,0.4705
+P0362.jpg,tesseract_default,test,seen,Nexe,,,0.4664
+P0363.jpg,tesseract_default,test,seen,Vonocab,Ey,,0.441
+P0364.jpg,tesseract_default,test,seen,Avolac,Hoke.,,0.4628
+P0365.jpg,tesseract_default,test,seen,Apeclo,vi,,0.5003
+P0366.jpg,tesseract_default,test,unseen,Prestel,,,0.4077
+P0367.jpg,tesseract_default,test,unseen,Cinamycin,"(myc
+/|",,0.5229
+P0368.jpg,tesseract_default,test,seen,Flamex,Ea,,0.443
+P0369.jpg,tesseract_default,test,seen,Nexpro,,,0.4728
+P0370.jpg,tesseract_default,test,unseen,Ezytake,Soh,,0.4227
+P0371.jpg,tesseract_default,test,seen,Anustat,Aru,,0.4968
+P0372.jpg,tesseract_default,test,seen,Telmacal,Te,,0.5122
+P0373.jpg,tesseract_default,test,unseen,Coralcal,Corel,,0.4803
+P0374.jpg,tesseract_default,test,seen,Apeclo,Apeela,,0.4534
+P0375.jpg,tesseract_default,test,seen,Myolax,Dye,,0.5027
+P0376.jpg,tesseract_default,test,seen,Dexnaaf,,,0.5213
+P0377.jpg,tesseract_default,test,seen,Raditil,,,0.4363
+P0378.jpg,tesseract_default,test,seen,Apeclo,Apeelo,,0.4916
+P0379.jpg,tesseract_default,test,seen,Myolax,Coyle,,0.5273
+P0380.jpg,tesseract_default,test,unseen,Decoral,Devote,,0.4549
+P0381.jpg,tesseract_default,test,seen,Vonocab,\ndtab,,0.5123
+P0382.jpg,tesseract_default,test,seen,Fylox,aye,,0.4866
+P0383.jpg,tesseract_default,test,seen,Montelon,Maa,,0.4164
+P0384.jpg,tesseract_default,test,seen,Bilaxe,Clave,,0.4298
+P0385.jpg,tesseract_default,test,unseen,Dexila,Duila,,0.4586
+P0386.jpg,tesseract_default,test,seen,Dexnaaf,Danas,,0.5104
+P0387.jpg,tesseract_default,test,unseen,Napxon,,,0.4852
+P0388.jpg,tesseract_default,test,seen,Apeclo,(j pelo,,0.4508
+P0389.jpg,tesseract_default,test,seen,Nexpro,Nenora,,0.4389
+P0390.jpg,tesseract_default,test,seen,Bilaxe,Orloxe,,0.4328
+P0391.jpg,tesseract_default,test,unseen,Rostil,,,0.421
+P0392.jpg,tesseract_default,test,unseen,Bionic,(han,,0.4451
+P0393.jpg,tesseract_default,test,seen,Napa,Nip,,0.4546
+P0394.jpg,tesseract_default,test,unseen,Prestel,he,,0.4452
+P0395.jpg,tesseract_default,test,seen,Tajenta,,,0.4096
+P0396.jpg,tesseract_default,test,seen,Ecosprin,Cope,,0.472
+P0397.jpg,tesseract_default,test,unseen,Mixit,"0
+Mini",,0.4592
+P0398.jpg,tesseract_default,test,unseen,Medragust,eit,,0.4664
+P0399.jpg,tesseract_default,test,unseen,Dexnaat,,,0.4445
+P0400.jpg,tesseract_default,test,unseen,Tojenta,,,0.4353
+P0401.jpg,tesseract_default,test,seen,Diaryl,"Djary|
+val",,0.4969
+P0402.jpg,tesseract_default,test,seen,Tarlica,Tonle,,0.4506
+P0403.jpg,tesseract_default,test,seen,Raditil,,,0.4353
+P0404.jpg,tesseract_default,test,seen,Fylox,Plex,,0.3929
+P0405.jpg,tesseract_default,test,seen,Bilaxe,Bile,,0.4358
+P0406.jpg,tesseract_default,test,seen,Dexnaaf,Dao,,0.4069
+P0407.jpg,tesseract_default,test,seen,myolax,,,0.432
+P0408.jpg,tesseract_default,test,seen,Raditil,Ralf,,0.4375
+P0409.jpg,tesseract_default,test,seen,Montelon,moth,,0.4609
+P0410.jpg,tesseract_default,test,seen,Dexnaaf,Du,,0.4173
+P0411.jpg,tesseract_default,test,seen,Apeclo,Apcel,,0.4277
+P0412.jpg,tesseract_default,test,unseen,Nebanol,Aa,,0.4609
+P0413.jpg,tesseract_default,test,unseen,Prestel,Fro,,0.4576
+P0414.jpg,tesseract_default,test,unseen,Gestirenol,(ufo,,0.5319
+P0415.jpg,tesseract_default,test,unseen,Coraleal,( roll,,0.4523
+P0416.jpg,tesseract_default,test,unseen,Orofer,ort,,0.5554
+P0417.jpg,tesseract_default,test,seen,Dexnaaf,Dan,,0.4759
+P0418.jpg,tesseract_default,test,seen,Xyflo,Re,,0.4426
+P0419.jpg,tesseract_default,test,seen,Bilaxe,are,,0.4596
+P0420.jpg,tesseract_default,test,unseen,Utifos,,,0.4346
+P0421.jpg,tesseract_default,test,unseen,Elodep,Glodep,,0.4593
+P0422.jpg,tesseract_default,test,seen,Tryptin,,,0.4661
+P0423.jpg,tesseract_default,test,seen,Itokine,Cfo Kut,,0.4311
+P0424.jpg,tesseract_default,test,unseen,Atoz,AM fm,,0.4473
+P0425.jpg,tesseract_default,test,seen,Nexum Mups 20,Nxt Mh,,0.4589
+P0426.jpg,tesseract_default,test,seen,Clavutil,Clavyti,,0.4975
+P0427.jpg,tesseract_default,test,unseen,Bilau,(Bilan,,0.4193
+P0428.jpg,tesseract_default,test,unseen,Trilock,ly ‘a,,0.4333
+P0429.jpg,tesseract_default,test,unseen,ocof,,,0.4365
+P0430.jpg,tesseract_default,test,seen,Cortan,Getau,,0.471
+P0431.jpg,tesseract_default,test,seen,Ecosprin,,,0.4401
+P0432.jpg,tesseract_default,test,seen,Rosuva,,,0.4341
+P0433.jpg,tesseract_default,test,seen,Telmidip,To,,0.4607
+P0434.jpg,tesseract_default,test,unseen,Zo.mups 20,a,,0.4477
+P0435.jpg,tesseract_default,test,unseen,Levox,Levox,,0.4383
+P0436.jpg,tesseract_default,test,unseen,Bilau,(rilau,,0.4452
+P0437.jpg,tesseract_default,test,unseen,Trilock,hy ud,,0.4411
+P0438.jpg,tesseract_default,test,unseen,Brezofil,Brea,,0.454
+P0439.jpg,tesseract_default,test,seen,Ambrox,Amltox,,0.4823
+P0440.jpg,tesseract_default,test,seen,Telmidip,a,,0.5199
+P0441.jpg,tesseract_default,test,seen,Nexe,Nexe,,0.4435
+P0442.jpg,tesseract_default,test,unseen,Bilau,,,0.4569
+P0443.jpg,tesseract_default,test,seen,Itokine,Toles,,0.5351
+P0444.jpg,tesseract_default,test,seen,Nexum Mups 20,NG Mi,,0.4846
+P0445.jpg,tesseract_default,test,unseen,Brodil,Br,,0.4766
+P0446.jpg,tesseract_default,test,seen,Bilaxe,,,0.4784
+P0447.jpg,tesseract_default,test,seen,pantonix,pf,,0.4885
+P0448.jpg,tesseract_default,test,seen,Bilaxe,,,0.4316
+P0449.jpg,tesseract_default,test,unseen,Tigover,Ts over,,0.4684
+P0450.jpg,tesseract_default,test,unseen,Raditril,Qt,,0.4443
+P0451.jpg,tesseract_default,test,seen,melpred,trp,,0.462
+P0452.jpg,tesseract_default,test,seen,Esohil,,,0.4682
+P0453.jpg,tesseract_default,test,unseen,Apeelo,tu,,0.4949
+P0454.jpg,tesseract_default,test,unseen,Telmiaip,Teh,,0.4669
+P0455.jpg,tesseract_default,test,seen,Rivo,,,0.4938
+P0456.jpg,tesseract_default,test,seen,Bilaxe,Brlave,,0.4744
+P0457.jpg,tesseract_default,test,seen,Napa,,,0.402
+P0458.jpg,tesseract_default,test,seen,xyflo,,,0.4751
+P0459.jpg,tesseract_default,test,unseen,Tuspel,“Tul,,0.4843
+P0460.jpg,tesseract_default,test,seen,Esohil,(sek,,0.5044
+P0461.jpg,tesseract_default,test,seen,Rivo,Rie,,0.4551
+P0462.jpg,tesseract_default,test,unseen,Adora,pei,,0.4284
+P0463.jpg,tesseract_default,test,seen,Nexe,,,0.3894
+P0464.jpg,tesseract_default,test,seen,Ligazid,"ned
+ri",,0.4238
+P0465.jpg,tesseract_default,test,unseen,Telmiva,Tava,,0.447
+P0466.jpg,tesseract_default,test,unseen,Furotil,Fitel],,0.5171
+P0467.jpg,tesseract_default,test,unseen,Alatol,Maho,,0.4678
+P0468.jpg,tesseract_default,test,unseen,Coralcal,,,0.4251
+P0469.jpg,tesseract_default,test,seen,Nexe,,,0.4703
+P0470.jpg,tesseract_default,test,seen,Itokine,Toldue,,0.4647
+P0471.jpg,tesseract_default,test,seen,Tryptin,Tp,,0.4733
+P0472.jpg,tesseract_default,test,seen,Nexe mups,Neve 7,,0.4979
+P0473.jpg,tesseract_default,test,unseen,Duoblock,Dwob uk,,0.4348
+P0474.jpg,tesseract_default,test,unseen,Inderal,Tnwwb,,0.4164
+P0475.jpg,tesseract_default,test,unseen,Coralcal,A,,0.4682
+P0476.jpg,tesseract_default,test,seen,Bilaxe,(hye,,0.4353
+P0477.jpg,tesseract_default,test,seen,Vonocab,\/orncah,,0.4915
+P0478.jpg,tesseract_default,test,unseen,Gavinaaf,"(,
+co)",,0.5092
+P0479.jpg,tesseract_default,test,unseen,Rhinomist,st,,0.4339
+P0480.jpg,tesseract_default,test,unseen,Nopxon,Nagle,,0.4029
+P0481.jpg,tesseract_default,test,unseen,Carticare,(fat,,0.3058
+P0482.jpg,tesseract_default,test,seen,Vonocab,vonttad,,0.2538
+P0483.jpg,tesseract_default,test,seen,Bilaxe,Pilon,,0.2726
+P0484.jpg,tesseract_default,test,seen,Raditil,,,0.2983
+P0485.jpg,tesseract_default,test,unseen,Ralee,,,0.2804
+P0486.jpg,tesseract_default,test,unseen,Prestel,Pate,,0.2802
+P0487.jpg,tesseract_default,test,unseen,Rofixim,"6
+yin
+
+Ro",,0.2794
+P0488.jpg,tesseract_default,test,seen,Nexpro,Nevptt,,0.3595
+P0489.jpg,tesseract_default,test,unseen,Vonorab,,,0.259
+P0490.jpg,tesseract_default,test,seen,kinate,Kibale,,0.2439
+P0491.jpg,tesseract_default,test,seen,Algin,,,0.2331
+P0492.jpg,tesseract_default,test,unseen,ucrafate,Utopt,,0.2546
+P0493.jpg,tesseract_default,test,unseen,Gavinaaf,,,0.2221
+P0494.jpg,tesseract_default,test,seen,Duracef,vate,,0.2672
+P0495.jpg,tesseract_default,test,seen,Nexe,Neve,,0.2243
+P0496.jpg,tesseract_default,test,unseen,Fixgul,Fg,,0.2791
+P0497.jpg,tesseract_default,test,seen,Rolac,Rolae,,0.2322
+P0498.jpg,tesseract_default,test,seen,Napa,,,0.2786
+P0499.jpg,tesseract_default,test,seen,Alcet,pleet,,0.2479
+P0500.jpg,tesseract_default,test,seen,Arlin,Adin,,0.2409
+P0501.jpg,tesseract_default,test,seen,Spilac,,,0.2617
+P0502.jpg,tesseract_default,test,unseen,Lactu,Lact,,0.2393
+P0503.jpg,tesseract_default,test,seen,Nexe mups,inten,,0.3057
+P0504.jpg,tesseract_default,test,seen,Algin,Alin,,0.228
+P0505.jpg,tesseract_default,test,seen,Nexpro,Nevgt,,0.2174
+P0506.jpg,tesseract_default,test,seen,Kinate,Et,,0.2406
+P0507.jpg,tesseract_default,test,seen,Amilin,mol,,0.2661
+P0508.jpg,tesseract_default,test,seen,Utromeg,vat,,0.2334
+P0509.jpg,tesseract_default,test,unseen,Apeelo,fipeelo,,0.2307
+P0510.jpg,tesseract_default,test,unseen,Prestel,Roe,,0.2328
+P0511.jpg,tesseract_default,test,seen,Fylox,baler,,0.242
+P0512.jpg,tesseract_default,test,seen,Avloclav,vl tev,,0.2247
+P0513.jpg,tesseract_default,test,unseen,Klabid,,,0.2148
+P0514.jpg,tesseract_default,test,unseen,Dexila,Huth,,0.2254
+P0515.jpg,tesseract_default,test,unseen,Atozen,Foner,,0.2481
+P0516.jpg,tesseract_default,test,seen,Napa,Nopa,,0.2351
+P0517.jpg,tesseract_default,test,unseen,Mixit,Miyit,,0.2322
+P0518.jpg,tesseract_default,test,seen,Normens,Nomad,,0.2416
+P0519.jpg,tesseract_default,test,seen,Raditil,,,0.24
+P0520.jpg,tesseract_default,test,seen,Vonocab,,,0.2374
+P0521.jpg,tesseract_default,test,seen,Furotil Plus,riety,,0.229
+P0522.jpg,tesseract_default,test,seen,Algin,ak,,0.2235
+P0523.jpg,tesseract_default,test,seen,hemofix,har,,0.2588
+P0524.jpg,tesseract_default,test,unseen,kindical D,ual,,0.2357
+P0525.jpg,tesseract_default,test,unseen,Gestrenol,(jusrene,,0.234
+P0526.jpg,tesseract_default,test,unseen,Feup,Feup,,0.225
+P0527.jpg,tesseract_default,test,unseen,Cidex,,,0.2264
+P0528.jpg,tesseract_default,test,seen,Nexpro,Nanpea,,0.2259
+P0529.jpg,tesseract_default,test,seen,Bilaxe,Aslan,,0.2241
+P0530.jpg,tesseract_default,test,unseen,Airmont,[ned,,0.244
+P0531.jpg,tesseract_default,test,unseen,Sardopa,,,0.2344
+P0532.jpg,tesseract_default,test,unseen,Adovas,Alva,,0.2298
+P0533.jpg,tesseract_default,test,seen,Normens,NSnunchy,,0.2873
+P0534.jpg,tesseract_default,test,seen,Loxodol,iol,,0.2908
+P0535.jpg,tesseract_default,test,seen,Nexe,,,0.2747
+P0536.jpg,tesseract_default,test,unseen,Seko,sels,,0.2911
+P0537.jpg,tesseract_default,test,seen,Nexe,nee,,0.2541
+P0538.jpg,tesseract_default,test,seen,Indo,,,0.2339
+P0539.jpg,tesseract_default,test,unseen,Seko,Jef,,0.2455
+P0540.jpg,tesseract_default,test,seen,Nexe,rye,,0.533
+P0541.jpg,tesseract_default,test,seen,Texit,exif,,0.4671
+P0542.jpg,tesseract_default,test,seen,Finix,,,0.4537
+P0543.jpg,tesseract_default,test,seen,Nexe,Nay,,0.4122
+P0544.jpg,tesseract_default,test,unseen,Seko,Seka,,0.3746
+P0545.jpg,tesseract_default,test,unseen,Seko,Seho,,0.4347
+P0546.jpg,tesseract_default,test,seen,Esonix,,,0.4325
+P0547.jpg,tesseract_default,test,unseen,K-flex,,,0.4057
+P0548.jpg,tesseract_default,test,unseen,herpex,bale,,0.4377
+P0549.jpg,tesseract_default,test,seen,Indo,[nds,,0.4803
+P0550.jpg,tesseract_default,test,seen,Nexe,nie,,0.4491
+P0551.jpg,tesseract_default,test,unseen,Seko,,,0.4307
+P0552.jpg,tesseract_default,test,unseen,Seko,,,0.4784
+P0553.jpg,tesseract_default,test,seen,Nexe,Neve,,0.4599
+P0554.jpg,tesseract_default,test,seen,Nexe,Nae,,0.4626
+P0555.jpg,tesseract_default,test,unseen,Seko,Selo,,0.4583
+P0556.jpg,tesseract_default,test,seen,Indo,,,0.4693
+P0557.jpg,tesseract_default,test,seen,Nexe,Net,,0.541
+P0558.jpg,tesseract_default,test,seen,Arlin,Aylin,,0.5977
+P0559.jpg,tesseract_default,test,seen,Ceevit,Cay},,0.6418
+P0560.jpg,tesseract_default,test,seen,Dexnaaf,Das,,1.0373
+P0561.jpg,tesseract_default,test,seen,Bilaxe,Bilaye,,0.8313
+P0562.jpg,tesseract_default,test,unseen,Ezytake,oy Ike,,0.5962
+P0563.jpg,tesseract_default,test,unseen,viodin,Viodhn,,0.6332
+P0564.jpg,tesseract_default,test,seen,Anustat,Phaht,,0.5951
+P0565.jpg,tesseract_default,test,seen,Tryptin,"|
+
+ir",,0.6405
+P0566.jpg,tesseract_default,test,seen,Montelon,bin,,0.6218
+P0567.jpg,tesseract_default,test,unseen,Lyric,lyr G,,0.5836
+P0568.jpg,tesseract_default,test,seen,Dextac,Dada,,0.6036
+P0569.jpg,tesseract_default,test,unseen,Flexi,Plax’,,0.467
+P0570.jpg,tesseract_default,test,seen,Beklo,,,0.4763
+P0571.jpg,tesseract_default,test,seen,Xiva,Xv,,0.4292
+P0572.jpg,tesseract_default,test,seen,Xyflo,,,0.4573
+P0573.jpg,tesseract_default,test,seen,Bilaxe,Atha,,0.4681
+P0574.jpg,tesseract_default,test,seen,Dexnaaf,,,0.4296
+P0575.jpg,tesseract_default,test,seen,Frenxit,Fyeng't,,0.4437
+P0576.jpg,tesseract_default,test,seen,Bexitrol,Base,,0.4702
+P0577.jpg,tesseract_default,test,seen,Methicap,,,0.4623
+P0578.jpg,tesseract_default,test,seen,Cefotil,Cot,,0.4587
+P0579.jpg,tesseract_default,test,seen,Nexe,Noxd,,0.468
+P0580.jpg,tesseract_default,test,seen,HPR DS,,,0.4586
+P0581.jpg,tesseract_default,test,seen,Fixocard,,,0.4317
+P0582.jpg,tesseract_default,test,seen,Telmacal,,,0.4338
+P0583.jpg,tesseract_default,test,seen,Tajenta,"a
+Toya",,0.4512
+P0584.jpg,tesseract_default,test,seen,Diaryl,Dive,,0.4684
+P0585.jpg,tesseract_default,test,unseen,mixit,Minit,,0.4851
+P0586.jpg,tesseract_default,test,seen,Dexnaaf,Denn of,,0.456
+P0587.jpg,tesseract_default,test,seen,Povital,Pot,,0.49
+P0588.jpg,tesseract_default,test,seen,Flamyd,Foy,,0.4729
+P0589.jpg,tesseract_default,test,unseen,Delanix,Dalai,,0.4954
+P0590.jpg,tesseract_default,test,seen,Torax,,,0.4316
+P0591.jpg,tesseract_default,test,seen,Fixgut,Figur,,0.4281
+P0592.jpg,tesseract_default,test,seen,Ratinol,let f,,0.5248
+P0593.jpg,tesseract_default,test,seen,Lactomore,buna,,0.4913
+P0594.jpg,tesseract_default,test,seen,Novotril,,,0.4526
+P0595.jpg,tesseract_default,test,seen,Voltalin,,,0.4402
+P0596.jpg,tesseract_default,test,seen,Telmivas,Tatnivd,,0.435
+P0597.jpg,tesseract_default,test,seen,Pantonix,fo,,0.479
+P0598.jpg,tesseract_default,test,unseen,fusid,fisid,,0.4562
+P0599.jpg,tesseract_default,test,unseen,Anfree,ble,,0.4398
+P0600.jpg,tesseract_default,test,unseen,Disopan,Ds,,0.4581
+P0601.jpg,tesseract_default,test,unseen,Amlocal,frovtal,,0.4479
+P0602.jpg,tesseract_default,test,seen,escilex,ESllaey,,0.4781
+P0603.jpg,tesseract_default,test,unseen,Estes 300,tis 0,,0.4539
+P0604.jpg,tesseract_default,test,seen,escilex,LAtley,,0.4525
+P0605.jpg,tesseract_default,test,unseen,Analac,,,0.4657
+P0606.jpg,tesseract_default,test,seen,Zimax,may,,0.4781
+P0607.jpg,tesseract_default,test,seen,Dexter,,,0.4565
+P0608.jpg,tesseract_default,test,seen,Xinc,nt,,0.495
+P0609.jpg,tesseract_default,test,unseen,Ben A,Drnl-4,,0.4673
+P0610.jpg,tesseract_default,test,seen,Dexter,,,0.4328
+P0611.jpg,tesseract_default,test,unseen,Vorinox,Vion XK,,0.4978
+P0612.jpg,tesseract_default,test,seen,Xyril,x70],,0.4659
+P0613.jpg,tesseract_default,test,seen,Fenadin,fenabnl,,0.5036
+P0614.jpg,tesseract_default,test,seen,Bilan,,,0.4352
+P0615.jpg,tesseract_default,test,seen,Dexter,,,0.4401
+P0616.jpg,tesseract_default,test,unseen,Deflacort,,,0.4817
+P0617.jpg,tesseract_default,test,unseen,Estes 300,(nhl,,0.4778
+P0618.jpg,tesseract_default,test,seen,clavusef,,,0.5084
+P0619.jpg,tesseract_default,test,seen,DON A,"UWA,",,0.522
+P0620.jpg,tesseract_default,test,unseen,Panaseng,,,0.4663
+P0621.jpg,tesseract_default,test,seen,xinc B,war),,0.459
+P0622.jpg,tesseract_default,test,seen,M-Kast,"Mm
+
+(n",,0.4819
+P0623.jpg,tesseract_default,test,unseen,Bexter,,,0.4361
+P0624.jpg,tesseract_default,test,seen,cildip,Cl bi,,0.496
+P0625.jpg,tesseract_default,test,seen,Dexter,,,0.4539
+P0626.jpg,tesseract_default,test,unseen,vorinox,Vanne x,,0.4551
+P0627.jpg,tesseract_default,test,seen,Xyril,xyn/,,0.4437
+P0628.jpg,tesseract_default,test,seen,Fenadin,fenabn/,,0.4613
+P0629.jpg,tesseract_default,test,seen,Bilan,,,0.473
+P0630.jpg,tesseract_default,test,seen,Dexter,,,0.4699
+P0631.jpg,tesseract_default,test,unseen,Phenocid,phonat e,,0.4451
+P0632.jpg,tesseract_default,test,unseen,viglimet,,,0.4786
+P0633.jpg,tesseract_default,test,unseen,Glymed,,,0.4912
+P0634.jpg,tesseract_default,test,seen,Dexter,,,0.4533
+P0635.jpg,tesseract_default,test,unseen,ropitor,Depp,,0.4285
+P0636.jpg,tesseract_default,test,seen,Neuroxen,,,0.4277
+P0637.jpg,tesseract_default,test,unseen,methomol,New),,0.4518
+P0638.jpg,tesseract_default,test,seen,Relaxo,who oif,,0.4401
+P0639.jpg,tesseract_default,test,seen,Dexter,,,0.4402
+P0640.jpg,tesseract_default,test,seen,Dexter,,,0.4443
+P0641.jpg,tesseract_default,test,seen,Emlidus,,,0.48
+P0642.jpg,tesseract_default,test,unseen,lanolin,Nunn,,0.478
+P0643.jpg,tesseract_default,test,seen,m-lucas 10,fll,,0.4625
+P0644.jpg,tesseract_default,test,seen,DON A,oda,,0.4725
+P0645.jpg,tesseract_default,test,seen,Xinc,,,0.4576
+P0646.jpg,tesseract_default,test,seen,norium,Noyve!,,0.4562
+P0647.jpg,tesseract_default,test,seen,Nameton,,,0.4884
+P0648.jpg,tesseract_default,test,unseen,voligel,vitae,,0.4974
+P0649.jpg,tesseract_default,test,unseen,Gel,get,,0.446
+P0650.jpg,tesseract_default,test,unseen,Combicid,,,0.4565
+P0651.jpg,tesseract_default,test,seen,cildip,Oh,,0.4485
+P0652.jpg,tesseract_default,test,unseen,Naproxen,Neyoxen),,0.4559
+P0653.jpg,tesseract_default,test,seen,Salost,bxlosp,,0.5191
+P0654.jpg,tesseract_default,test,seen,Dexter,Depot,,0.518
+P0655.jpg,tesseract_default,test,seen,m-lucas 10,m-honip,,0.4576
+P0656.jpg,tesseract_default,test,unseen,propenta,frfmact,,0.311
+P0657.jpg,tesseract_default,test,seen,Ecosprin,,,0.2522
+P0658.jpg,tesseract_default,test,seen,Dexter,Dopbe,,0.2635
+P0659.jpg,tesseract_default,test,seen,Dexter,,,0.238
+P0660.jpg,tesseract_default,test,unseen,Gefapix,Cpa,,0.2474
+P0661.jpg,tesseract_default,test,unseen,Monas 10,Monaslo,,0.2639
+P0662.jpg,tesseract_default,test,seen,fexo,,,0.2476
+P0663.jpg,tesseract_default,test,seen,Dexter,Leyes,,0.2546
+P0664.jpg,tesseract_default,test,seen,Neuroxen,Nifumef,,0.2558
+P0665.jpg,tesseract_default,test,seen,m-lucas 10,,,0.3191
+P0666.jpg,tesseract_default,test,unseen,Naproxen,Neaweptud,,0.2532
+P0667.jpg,tesseract_default,test,unseen,radiflex,,,0.2591
+P0668.jpg,tesseract_default,test,seen,DON A,[olon!d,,0.2708
+P0669.jpg,tesseract_default,test,seen,Dexter 60,Dust,,0.243
+P0670.jpg,tesseract_default,test,unseen,Denixil,dew,,0.2472
+P0671.jpg,tesseract_default,test,unseen,moxilin,Movin,,0.2537
+P0672.jpg,tesseract_default,test,seen,Montene,foot,,0.2609
+P0673.jpg,tesseract_default,test,seen,Fenadin,ful,,0.2421
+P0674.jpg,tesseract_default,test,seen,Napa,,,0.2833
+P0675.jpg,tesseract_default,test,seen,Dexter,,,0.2894
+P0676.jpg,tesseract_default,test,unseen,probio,fob,,0.2727
+P0677.jpg,tesseract_default,test,seen,DON A,Dy,,0.2289
+P0678.jpg,tesseract_default,test,unseen,denixil,Du wl,,0.2698
+P0679.jpg,tesseract_default,test,seen,Neuroxen,Nuwaten),,0.268
+P0680.jpg,tesseract_default,test,seen,Asynta,Ayo,,0.2466
+P0681.jpg,tesseract_default,test,seen,Dexter,Derhe,,0.2565
+P0682.jpg,tesseract_default,test,seen,Bislol,(nal,,0.319
+P0683.jpg,tesseract_default,test,seen,rosu,,,0.2631
+P0684.jpg,tesseract_default,test,seen,Dexter,,,0.2592
+P0685.jpg,tesseract_default,test,seen,Alfane,fdpohe_,,0.2831
+P0686.jpg,tesseract_default,test,seen,DON A,Doi.,,0.2473
+P0687.jpg,tesseract_default,test,seen,Dexter,,,0.2879
+P0688.jpg,tesseract_default,test,seen,Avolac,,,0.2533
+P0689.jpg,tesseract_default,test,unseen,Toramax,Tovamey.,,0.2438
+P0690.jpg,tesseract_default,test,seen,Relentus,"jlelnd,",,0.2282
+P0691.jpg,tesseract_default,test,seen,arth,,,0.2683
+P0692.jpg,tesseract_default,test,seen,Neuroxen,Neworreed,,0.2475
+P0693.jpg,tesseract_default,test,unseen,Calbon,,,0.2432
+P0694.jpg,tesseract_default,test,seen,Dexter,,,0.248
+P0695.jpg,tesseract_default,test,unseen,Flamfix,flembig,,0.2648
+P0696.jpg,tesseract_default,test,seen,arth,Ay,,0.2355
+P0697.jpg,tesseract_default,test,seen,Neuroxen,nestor!,,0.2952
+P0698.jpg,tesseract_default,test,seen,m-lucas 10,ads 1),,0.2962
+P0699.jpg,tesseract_default,test,seen,m-lucas,M- |n lon,,0.2537
+P0700.jpg,tesseract_default,test,seen,Fenadin,,,0.3116
+P0701.jpg,tesseract_default,test,unseen,Terbikill,Te vbikell,,0.2835
+P0702.jpg,tesseract_default,test,seen,Xyril,yynl,,0.3229
+P0703.jpg,tesseract_default,test,seen,Biscor,[ysh,,0.2978
+P0704.jpg,tesseract_default,test,seen,Dexter,Myohe,,0.2866
+P0705.jpg,tesseract_default,test,unseen,Combicid,(ably,,0.3044
+P0706.jpg,tesseract_default,test,seen,Gintex,Ghtop,,0.2458
+P0707.jpg,tesseract_default,test,seen,Estes,Lites,,0.2374
+P0708.jpg,tesseract_default,test,unseen,Setra,Sch,,0.2748
+P0709.jpg,tesseract_default,test,seen,Escilex,Esuibx,,0.3203
+P0710.jpg,tesseract_default,test,seen,vigorex,Vga,,0.2726
+P0711.jpg,tesseract_default,test,seen,Dexter,Denke,,0.3048
+P0712.jpg,tesseract_default,test,seen,E-vit,,,0.2682
+P0713.jpg,tesseract_default,test,seen,m-lucas 10,mele,,0.2852
+P0714.jpg,tesseract_default,test,seen,Ecosprin Plus,Ef,,0.2914
+P0715.jpg,tesseract_default,test,seen,Rivarox,[\iany,,0.3066
+P0716.jpg,tesseract_default,test,seen,Bislol,(biel ot,,0.2385
+P0717.jpg,tesseract_default,test,seen,rosu,Bue,,0.3047
+P0718.jpg,tesseract_default,test,seen,Dexter,,,0.2322
+P0719.jpg,tesseract_default,test,seen,Alfane,Hifi,,0.2702
+P0720.jpg,tesseract_default,test,seen,Neuroxen,Noe),,0.2474
+P0721.jpg,tesseract_default,test,seen,m-lucas 10,Mbt,,0.2614
+P0722.jpg,tesseract_default,test,seen,Dexter,Lippe,,0.2959
+P0723.jpg,tesseract_default,test,seen,Calboral dx,Glntd X,,0.2536
+P0724.jpg,tesseract_default,test,unseen,deviry,Dee/),,0.2382
+P0725.jpg,tesseract_default,test,seen,Bislol,Spr!,,0.2396
+P0726.jpg,tesseract_default,test,seen,rosu,,,0.2267
+P0727.jpg,tesseract_default,test,unseen,vbi care,bi ore,,0.2274
+P0728.jpg,tesseract_default,test,unseen,ENQ,Enb,,0.2554
+P0729.jpg,tesseract_default,test,unseen,Setra,Ce,,0.2683
+P0730.jpg,tesseract_default,test,seen,Gintex,hint,,0.234
+P0731.jpg,tesseract_default,test,seen,vigorex,wns,,0.2995
+P0732.jpg,tesseract_default,test,seen,Dexter,yeh,,0.223
+P0733.jpg,tesseract_default,test,seen,clacef,,,0.2265
+P0734.jpg,tesseract_default,test,seen,m-lucas 10,tule,,0.2329
+P0735.jpg,tesseract_default,test,seen,acliz plus,Daphyee,,0.2697
+P0736.jpg,tesseract_default,test,seen,Dexter,,,0.2271
+P0737.jpg,tesseract_default,test,unseen,Amlip,Joxhe,,0.2375
+P0738.jpg,tesseract_default,test,seen,Cildip,,,0.2342
+P0739.jpg,tesseract_default,test,unseen,denixil,,,0.2525
+P0740.jpg,tesseract_default,test,unseen,folzin,palin,,0.2835
+P0741.jpg,tesseract_default,test,seen,Calboral,ulyort,,0.231
+P0742.jpg,tesseract_default,test,seen,esprazo,Byprtls,,0.2287
+P0743.jpg,tesseract_default,test,unseen,Neuro,Nour,,0.2646
+P0744.jpg,tesseract_default,test,seen,acliz plus,lt,,0.2473
+P0745.jpg,tesseract_default,test,unseen,geolan,ba,,0.2393
+P0746.jpg,tesseract_default,test,seen,naprox,Nuproy,,0.2586
+P0747.jpg,tesseract_default,test,seen,esprazo,bs prio,,0.2609
+P0748.jpg,tesseract_default,test,seen,Napa,Nip,,0.2303
+P0749.jpg,tesseract_default,test,seen,Zimax,py,,0.2575
+P0750.jpg,tesseract_default,test,seen,montene,ual,,0.2638
+P0751.jpg,tesseract_default,test,seen,Neuro B,Nato,,0.2487
+P0752.jpg,tesseract_default,test,seen,Calboral,Lal bord,,0.2484
+P0753.jpg,tesseract_default,test,unseen,Amlip,(rns hp,,0.2905
+P0754.jpg,tesseract_default,test,seen,Calboral,albert!,,0.2543
+P0755.jpg,tesseract_default,test,unseen,folzin,Flha,,0.2266
+P0756.jpg,tesseract_default,test,seen,Esprazo,bspale,,0.2509
+P0757.jpg,tesseract_default,test,seen,viset,Viget,,0.2887
+P0758.jpg,tesseract_default,test,seen,Neuro-B,Nba’,,0.2631
+P0759.jpg,tesseract_default,test,seen,Napa,,,0.2668
+P0760.jpg,tesseract_default,test,unseen,Cap. Foldin,fir,,0.245
+P0761.jpg,tesseract_default,test,seen,Calboral,dalboral,,0.2408
+P0762.jpg,tesseract_default,test,seen,Nexum,Novum,,0.2587
+P0763.jpg,tesseract_default,test,unseen,Neuro,Newyp,,0.2385
+P0764.jpg,tesseract_default,test,seen,Napa,Naga,,0.2668
+P0765.jpg,tesseract_default,test,seen,lecor,Mat,,0.2448
+P0766.jpg,tesseract_default,test,unseen,Revarol,Loa,,0.2955
+P0767.jpg,tesseract_default,test,unseen,Gerhinal,,,0.2271
+P0768.jpg,tesseract_default,test,unseen,folzin,follin,,0.257
+P0769.jpg,tesseract_default,test,seen,Nexum,Nou,,0.2798
+P0770.jpg,tesseract_default,test,seen,Neuro B,Nuun,,0.2378
+P0771.jpg,tesseract_default,test,seen,Napa,NiPa,,0.2485
+P0772.jpg,tesseract_default,test,seen,Calboral,,,0.2641
+P0773.jpg,tesseract_default,test,seen,Montene,Manne,,0.2369
+P0774.jpg,tesseract_default,test,seen,calboral,,,0.2415
+P0775.jpg,tesseract_default,test,unseen,Folzin,ypprsyn,,0.243
+P0776.jpg,tesseract_default,test,unseen,Plus,,,0.226
+P0777.jpg,tesseract_default,test,seen,Dekalin,,,0.2343
+P0778.jpg,tesseract_default,test,seen,Zimax,ht pale,,0.2302
+P0779.jpg,tesseract_default,test,unseen,Neuro,yeutd,,0.2374
+P0780.jpg,tesseract_default,test,seen,Calboral,ulin,,0.277
+P0781.jpg,tesseract_default,test,seen,Flugal,,,0.2488
+P0782.jpg,tesseract_default,test,seen,lecor,,,0.2347
+P0783.jpg,tesseract_default,test,unseen,A-fun,A-fur,,0.2567
+P0784.jpg,tesseract_default,test,unseen,Neuro,b phe,,0.2401
+P0785.jpg,tesseract_default,test,unseen,Amlip,Ain}D,,0.2662
+P0786.jpg,tesseract_default,test,seen,calboral,,,0.2324
+P0787.jpg,tesseract_default,test,unseen,Folzin,fold,,0.2533
+P0788.jpg,tesseract_default,test,seen,Nexum,bsp\ate,,0.2575
+P0789.jpg,tesseract_default,test,unseen,visel,Vise},,0.2511
+P0790.jpg,tesseract_default,test,unseen,Neuro,Neg,,0.2633
+P0791.jpg,tesseract_default,test,seen,Calboral,lian,,0.2328
+P0792.jpg,tesseract_default,test,unseen,Folzin,Folin,,0.2557
+P0793.jpg,tesseract_default,test,unseen,epitra,,,0.2626
+P0794.jpg,tesseract_default,test,unseen,Neuro,Nur,,0.2366
+P0795.jpg,tesseract_default,test,seen,Calboral,,,0.2224
+P0796.jpg,tesseract_default,test,seen,Montene,vathen,,0.2229
+P0797.jpg,tesseract_default,test,unseen,Neuro,(ug,,0.242
+P0798.jpg,tesseract_default,test,unseen,Ambroy,tron,,0.2482
+P0799.jpg,tesseract_default,test,seen,Desolon,Nuva’,,0.2619
+P0800.jpg,tesseract_default,test,unseen,pel. Desolan,"ay,",,0.2411
+P0801.jpg,tesseract_default,test,seen,Barbit,ap’,,0.2695
+P0802.jpg,tesseract_default,test,seen,Flugal,,,0.2711
+P0803.jpg,tesseract_default,test,seen,Naprox,Bypreln,,0.265
+P0804.jpg,tesseract_default,test,unseen,Neuro,Nua),,0.2618
+P0805.jpg,tesseract_default,test,seen,calboral,,,0.2473
+P0806.jpg,tesseract_default,test,unseen,Arnitip,Anh,,0.24
+P0807.jpg,tesseract_default,test,unseen,epitra,Gert,,0.2712
+P0808.jpg,tesseract_default,test,unseen,Folzin,Folzin,,0.2444
+P0809.jpg,tesseract_default,test,seen,Calboral,(albord!,,0.2473
+P0810.jpg,tesseract_default,test,seen,Nexum,Nogum,,0.2432
+P0811.jpg,tesseract_default,test,unseen,Neuro,Nun,,0.2722
+P0812.jpg,tesseract_default,test,unseen,Linax,Lindy,,0.2333
+P0813.jpg,tesseract_default,test,seen,Montene,Morden?,,0.2296
+P0814.jpg,tesseract_default,test,seen,Microgest,Mieayt,,0.2642
+P0815.jpg,tesseract_default,test,unseen,Revatol,Reva,,0.2557
+P0816.jpg,tesseract_default,test,seen,Calboral,pal bored,,0.2866
+P0817.jpg,tesseract_default,test,unseen,Folzin,Polen,,0.2374
+P0818.jpg,tesseract_default,test,seen,Norium,Naoeuth,,0.2581
+P0819.jpg,tesseract_default,test,seen,viset,vis Of,,0.2384
+P0820.jpg,tesseract_default,test,unseen,Neuro,Neura,,0.2407
+P0821.jpg,tesseract_default,test,seen,Barbit,Giri,,0.2469
+P0822.jpg,tesseract_default,test,unseen,geolan,,,0.24
+P0823.jpg,tesseract_default,test,seen,Novelon lite,"oval"" li",,0.2402
+P0824.jpg,tesseract_default,test,seen,Seclo,Solo,,0.2792
+P0825.jpg,tesseract_default,test,unseen,Neuro,Nua,,0.2796
+P0826.jpg,tesseract_default,test,seen,Calbo,Cal ba,,0.2372
+P0827.jpg,tesseract_default,test,seen,Naprox,Nap,,0.2441
+P0828.jpg,tesseract_default,test,seen,Flugal,,,0.286
+P0829.jpg,tesseract_default,test,seen,Lecor,Ula,,0.2393
+P0830.jpg,tesseract_default,test,seen,Amitip,ANH,,0.2474
+P0831.jpg,tesseract_default,test,unseen,epitra,,,0.243
+P0832.jpg,tesseract_default,test,unseen,Folzin,Fol,,0.2422
+P0833.jpg,tesseract_default,test,seen,Calboral,bobo!,,0.2667
+P0834.jpg,tesseract_default,test,seen,Nexum,"Now""",,0.2457
+P0835.jpg,tesseract_default,test,unseen,Neuro,Nuvo,,0.2151
+P0836.jpg,tesseract_default,test,seen,Acliz Plus,Cully,,0.2252
+P0837.jpg,tesseract_default,test,unseen,geolan,[typo,,0.2264
+P0838.jpg,tesseract_default,test,seen,Fenix-v,leriy Vv,,0.2487
+P0839.jpg,tesseract_default,test,seen,Calboral-DX,Calon. oh,,0.2507
+P0840.jpg,tesseract_default,test,seen,Nexum,Ne NEA,,0.2792
+P0841.jpg,tesseract_default,test,unseen,Neuro,Nuys,,0.2242
+P0842.jpg,tesseract_default,test,unseen,Combicid,Cnt,,0.2373
+P0843.jpg,tesseract_default,test,seen,Ointment,CNN,,0.2428
+P0844.jpg,tesseract_default,test,seen,Rupa,Rupa,,0.2467
+P0845.jpg,tesseract_default,test,unseen,Fungidal,,,0.2335
+P0846.jpg,tesseract_default,test,unseen,demelon,Dent’,,0.2743
+P0847.jpg,tesseract_default,test,seen,Nexum,Noxum,,0.2316
+P0848.jpg,tesseract_default,test,seen,Flugal,,,0.2631
+P0849.jpg,tesseract_default,test,seen,Dekalin,Dekalin,,0.2774
+P0850.jpg,tesseract_default,test,seen,Lecor,LU,,0.2387
+P0851.jpg,tesseract_default,test,seen,Amitip,,,0.2356
+P0852.jpg,tesseract_default,test,unseen,Neuro,Nur,,0.2258
+P0853.jpg,tesseract_default,test,unseen,calcor,Calli,,0.2534
+P0854.jpg,tesseract_default,test,seen,Calboral,dalboral,,0.2559
+P0855.jpg,tesseract_default,test,unseen,Folzin,Folin,,0.237
+P0856.jpg,tesseract_default,test,seen,Esprazo,bypato,,0.2839
+P0857.jpg,tesseract_default,test,seen,Algin,Aig?,,0.2356
+P0858.jpg,tesseract_default,test,unseen,Neuro,Nua,,0.2901
+P0859.jpg,tesseract_default,test,unseen,Algin Plus,pully,,0.3142
+P0860.jpg,tesseract_default,test,unseen,Gestrenol,lu,,0.2463
+P0861.jpg,tesseract_default,test,seen,Calboral,lbat,,0.2517
+P0862.jpg,tesseract_default,test,unseen,Folzin,"\
+
+(au)",,0.2706
+P0863.jpg,tesseract_default,test,seen,Nexum,,,0.2944
+P0864.jpg,tesseract_default,test,seen,Algin,,,0.2954
+P0865.jpg,tesseract_default,test,seen,zimax,,,0.3017
+P0866.jpg,tesseract_default,test,seen,Montene,myarrdnd,,0.2803
+P0867.jpg,tesseract_default,test,unseen,Neuro,Nut,,0.2731
+P0868.jpg,tesseract_default,test,unseen,Gestrenol,Lae,,0.2927
+P0869.jpg,tesseract_default,test,seen,Flugal,Flush,,0.27
+P0870.jpg,tesseract_default,test,seen,Dekalin,Deda,,0.2787
+P0871.jpg,tesseract_default,test,seen,Naprox,Nip,,0.2349
+P0872.jpg,tesseract_default,test,seen,Lecor,,,0.2915
+P0873.jpg,tesseract_default,test,seen,Seclo,,,0.2231
+P0874.jpg,tesseract_default,test,unseen,Neuro,Nuutg,,0.2549
+P0875.jpg,tesseract_default,test,seen,Calboral,Lalbara,,0.2435
+P0876.jpg,tesseract_default,test,seen,Amitip,fit,,0.2591
+P0877.jpg,tesseract_default,test,seen,fenix-v,fare,,0.2322
+P0878.jpg,tesseract_default,test,seen,Calboral-DX,,,0.2033
+P0879.jpg,tesseract_default,test,seen,Nexum,Nou,,0.2051
+P0880.jpg,tesseract_default,test,unseen,Mups,Map),,0.2941
+P0881.jpg,tesseract_default,test,seen,Neuro B,Nand,,0.2269
+P0882.jpg,tesseract_default,test,seen,zimax,,,0.2593
+P0883.jpg,tesseract_default,test,seen,Montene,Non,,0.2254
+P0884.jpg,tesseract_default,test,unseen,Gestrenol,,,0.2384
+P0885.jpg,tesseract_default,test,seen,gascon,,,0.2247
+P0886.jpg,tesseract_default,test,unseen,demelon,Deeolo’,,0.2528
+P0887.jpg,tesseract_default,test,seen,Naprox,Abr,,0.2554
+P0888.jpg,tesseract_default,test,seen,Esprazo,,,0.2338
+P0889.jpg,tesseract_default,test,unseen,Neuro,Novato,,0.2461
+P0890.jpg,tesseract_default,test,seen,Calboral,alboral,,0.2398
+P0891.jpg,tesseract_default,test,seen,Amitip,Aoi fp,,0.2689
+P0892.jpg,tesseract_default,test,unseen,epitra,oxtaa,,0.244
+P0893.jpg,tesseract_default,test,unseen,D Cap,,,0.2308
+P0894.jpg,tesseract_default,test,seen,Calboral,Calbovl,,0.2442
+P0895.jpg,tesseract_default,test,unseen,Folzin,Fale,,0.2401
+P0896.jpg,tesseract_default,test,seen,Nexe mups,Kew,,0.2561
+P0897.jpg,tesseract_default,test,seen,Algin,,,0.2466
+P0898.jpg,tesseract_default,test,seen,Neuro B,Nuc,,0.2591
+P0899.jpg,tesseract_default,test,seen,Barbit,Bisa,,0.2383
+P0900.jpg,tesseract_default,test,seen,gascon,,,0.2281
+P0901.jpg,tesseract_default,test,unseen,Gestrenol,hho,,0.2626
+P0902.jpg,tesseract_default,test,unseen,Normen,Norrmény,,0.2363
+P0903.jpg,tesseract_default,test,unseen,AC PR,,,0.2476
+P0904.jpg,tesseract_default,test,seen,Seclo,,,0.242
+P0905.jpg,tesseract_default,test,seen,Neuro B,Niue,,0.2526
+P0906.jpg,tesseract_default,test,seen,Calboral,Cabot,,0.2473
+P0907.jpg,tesseract_default,test,seen,Amitip,,,0.2508
+P0908.jpg,tesseract_default,test,unseen,epitra,Bottra,,0.2571
+P0909.jpg,tesseract_default,test,unseen,Folzin,olin,,0.2513
+P0910.jpg,tesseract_default,test,seen,Calboral,Uulloral,,0.244
+P0911.jpg,tesseract_default,test,seen,Esprazo,,,0.2351
+P0912.jpg,tesseract_default,test,seen,Algin,Ate,,0.2402
+P0913.jpg,tesseract_default,test,seen,Neuro B,Noun,,0.2449
+P0914.jpg,tesseract_default,test,unseen,Gestrenol,wh,,0.2544
+P0915.jpg,tesseract_default,test,seen,Desolon,Deualo’,,0.2604
+P0916.jpg,tesseract_default,test,seen,Seclo,,,0.2419
+P0917.jpg,tesseract_default,test,seen,Naprox,Ae,,0.2556
+P0918.jpg,tesseract_default,test,unseen,Neuro,NiLary,,0.2708
+P0919.jpg,tesseract_default,test,seen,Calboral,calbined,,0.2594
+P0920.jpg,tesseract_default,test,seen,Amitip,Grup,,0.2875
+P0921.jpg,tesseract_default,test,unseen,Epitra,bpctta,,0.2697
+P0922.jpg,tesseract_default,test,seen,Flugal,,,0.2677
+P0923.jpg,tesseract_default,test,seen,Lecor,,,0.258
+P0924.jpg,tesseract_default,test,unseen,Folzin,,,0.2595
+P0925.jpg,tesseract_default,test,seen,Calboral,eyo,,0.2826
+P0926.jpg,tesseract_default,test,seen,Nexum,owe,,0.2781
+P0927.jpg,tesseract_default,test,seen,Algin,a gun,,0.2943
+P0928.jpg,tesseract_default,test,unseen,Neuro,Neary,,0.298
+P0929.jpg,tesseract_default,test,unseen,Gestrenol,,,0.3024
+P0930.jpg,tesseract_default,test,seen,Fenix-v,Pane,,0.2671
+P0931.jpg,tesseract_default,test,seen,Calboral DX,talon,,0.3345
+P0932.jpg,tesseract_default,test,seen,Nexum,Nbtum,,0.3093
+P0933.jpg,tesseract_default,test,seen,Neuro B,Nout,,0.3408
+P0934.jpg,tesseract_default,test,unseen,Bukof,Burda t,,0.3642
+P0935.jpg,tesseract_default,test,seen,Microgest,Nj Cu,,0.2927
+P0936.jpg,tesseract_default,test,unseen,Folzin,Foloqn,,0.2859
+P0937.jpg,tesseract_default,test,seen,calboral,Cllborel,,0.2777
+P0938.jpg,tesseract_default,test,seen,Nexum,Nertum,,0.2817
+P0939.jpg,tesseract_default,test,seen,Algin,"{
+
+Al gan",,0.3285
+P0940.jpg,tesseract_default,test,unseen,Neuro,Noun,,0.33
+P0941.jpg,tesseract_default,test,seen,Acliz Plus,,,0.2777
+P0942.jpg,tesseract_default,test,unseen,geolan,Gunn,,0.2687
+P0943.jpg,tesseract_default,test,unseen,demelon,Demlpn,,0.3187
+P0944.jpg,tesseract_default,test,seen,Flugal,,,0.2643
+P0945.jpg,tesseract_default,test,seen,Nexum,Now,,0.3064
+P0946.jpg,tesseract_default,test,seen,Naprox,Nuproy!,,0.2768
+P0947.jpg,tesseract_default,test,seen,Neuro B,Nour,,0.2802
+P0948.jpg,tesseract_default,test,seen,calboral,Lillie!,,0.2496
+P0949.jpg,tesseract_default,test,unseen,Epitra,be prti,,0.2589
+P0950.jpg,tesseract_default,test,seen,Amitip,,,0.2316
+P0951.jpg,tesseract_default,test,unseen,Fenix,For:,,0.2617
+P0952.jpg,tesseract_default,test,seen,Calboral-DX,,,0.2447
+P0953.jpg,tesseract_default,test,seen,Esprazo,Bynato,,0.2809
+P0954.jpg,tesseract_default,test,seen,Algin,"\
+A",,0.2806
+P0955.jpg,tesseract_default,test,seen,Neuro-B,Nay,,0.2486
+P0956.jpg,tesseract_default,test,unseen,?icrogent,“ep,,0.2958
+P0957.jpg,tesseract_default,test,unseen,Nystat,Night,,0.2778
+P0958.jpg,tesseract_default,test,seen,ESCilex,,,0.2375
+P0959.jpg,tesseract_default,test,seen,Escilex,ELtlep,,0.2722
+P0960.jpg,tesseract_default,test,seen,Tryptin,‘i fh,,0.2367
+P0961.jpg,tesseract_default,test,seen,Nexum,bev,,0.2573
+P0962.jpg,tesseract_default,test,seen,Xyril,yn],,0.2491
+P0963.jpg,tesseract_default,test,unseen,Cantilid,tghid,,0.2448
+P0964.jpg,tesseract_default,test,seen,calboral,Lg Lin,,0.2406
+P0965.jpg,tesseract_default,test,unseen,Farofew,fee!,,0.2338
+P0966.jpg,tesseract_default,test,unseen,Malucan,Mla,,0.2314
+P0967.jpg,tesseract_default,test,seen,Esprazo,,,0.2358
+P0968.jpg,tesseract_default,test,seen,reelife,bth,,0.2327
+P0969.jpg,tesseract_default,test,unseen,lufilox,,,0.2276
+P0970.jpg,tesseract_default,test,seen,Avolac,Aue,,0.2393
+P0971.jpg,tesseract_default,test,seen,Dexter,Dah,,0.2399
+P0972.jpg,tesseract_default,test,unseen,Deuxil,pon!,,0.2459
+P0973.jpg,tesseract_default,test,unseen,Nystat,Nyght,,0.2246
+P0974.jpg,tesseract_default,test,unseen,Setra,,,0.2259
+P0975.jpg,tesseract_default,test,seen,Escilex,eLtlep,,0.2385
+P0976.jpg,tesseract_default,test,seen,Tryptin,Ty,,0.2195
+P0977.jpg,tesseract_default,test,seen,Nexum,Neo,,0.2725
+P0978.jpg,tesseract_default,test,seen,Don A,don,,0.2181
+P0979.jpg,tesseract_default,test,seen,Xinc,Yiinc,,0.2733
+P0980.jpg,tesseract_default,test,unseen,Zovia,,,0.2096
+P0981.jpg,tesseract_default,test,seen,Zymet Pro,aye,,0.2865
+P0982.jpg,tesseract_default,test,seen,algin,,,0.2665
+P0983.jpg,tesseract_default,test,seen,Paloxi,Alex,,0.2259
+P0984.jpg,tesseract_default,test,seen,finix,fn,,0.2265
+P0985.jpg,tesseract_default,test,seen,cefotil,ecto,,0.2203
+P0986.jpg,tesseract_default,test,seen,FLAMEX,FLAMES,,0.2351
+P0987.jpg,tesseract_default,test,unseen,Bilon,,,0.2342
+P0988.jpg,tesseract_default,test,seen,sergel,,,0.2389
+P0989.jpg,tesseract_default,test,unseen,Bartrocin,Crifroun,,0.2282
+P0990.jpg,tesseract_default,test,seen,ointment,,,0.2305
+P0991.jpg,tesseract_default,test,unseen,viodin,V ibd in,,0.2667
+P0992.jpg,tesseract_default,test,unseen,mouthwash,,,0.2521
+P0993.jpg,tesseract_default,test,seen,Bislol,[yi,,0.2287
+P0994.jpg,tesseract_default,test,seen,Ecosprin,"ie
+
+f
+
+lope",,0.2292
+P0995.jpg,tesseract_default,test,unseen,zithrox,olny,,0.255
+P0996.jpg,tesseract_default,test,seen,m-lucas,able,,0.262
+P0997.jpg,tesseract_default,test,unseen,Dophylin,dy Pifbse,,0.2736
+P0998.jpg,tesseract_default,test,seen,Neuroxen,Awan,,0.2396
+P0999.jpg,tesseract_default,test,seen,sergel,Hegeh,,0.2305
+P1000.jpg,tesseract_default,test,unseen,celebrex,,,0.2314
+P1001.jpg,tesseract_default,test,unseen,Fusid,ty Oe,,0.2323
+P1002.jpg,tesseract_default,test,seen,Vildamet,,,0.2416
+P1003.jpg,tesseract_default,test,unseen,Emazid,frail,,0.2594
+P1004.jpg,tesseract_default,test,seen,Dexter,,,0.2623
+P1005.jpg,tesseract_default,test,seen,algin,boil,,0.2276
+P1006.jpg,tesseract_default,test,unseen,gaviflux,,,0.2531
+P1007.jpg,tesseract_default,test,seen,uliv,ulv,,0.2178
+P1008.jpg,tesseract_default,test,unseen,prolix,fobs ),,0.212
+P1009.jpg,tesseract_default,test,seen,Zymet,dma,,0.2615
+P1010.jpg,tesseract_default,test,seen,Dexter,,,0.2195
+P1011.jpg,tesseract_default,test,unseen,Denixil,Dew,,0.2338
+P1012.jpg,tesseract_default,test,unseen,gaviflux,,,0.2716
+P1013.jpg,tesseract_default,test,unseen,Bislol 5,Aull,,0.2252
+P1014.jpg,tesseract_default,test,seen,M-lucas,at C),,0.2211
+P1015.jpg,tesseract_default,test,seen,ginoba,Gyno be,,0.2238
+P1016.jpg,tesseract_default,test,unseen,moxilin,mM Buln,,0.2335
+P1017.jpg,tesseract_default,test,seen,vergon,ie,,0.226
+P1018.jpg,tesseract_default,test,unseen,Denixil,,,0.2143
+P1019.jpg,tesseract_default,test,seen,m-lucas,Adc,,0.2375
+P1020.jpg,tesseract_default,test,unseen,viglimet,,,0.2055
+P1021.jpg,tesseract_default,test,seen,Emlidus,,,0.2096
+P1022.jpg,tesseract_default,test,unseen,nutrifil,rel,,0.2921
+P1023.jpg,tesseract_default,test,seen,Dexter,,,0.2172
+P1024.jpg,tesseract_default,test,unseen,Escolex,es,,0.245
+P1025.jpg,tesseract_default,test,seen,Revocit,anal,,0.2268
+P1026.jpg,tesseract_default,test,unseen,Coralcal,,,0.2425
+P1027.jpg,tesseract_default,test,seen,maxpro,pol?,,0.3236
+P1028.jpg,tesseract_default,test,seen,Neuroxen,,,0.2263
+P1029.jpg,tesseract_default,test,unseen,drise,pie,,0.2564
+P1030.jpg,tesseract_default,test,seen,m-lucas,M-hlon,,0.2316
+P1031.jpg,tesseract_default,test,seen,doxoven,doyoven,,0.2559
+P1032.jpg,tesseract_default,test,seen,don A,Dow.,,0.233
+P1033.jpg,tesseract_default,test,seen,Xinc,"if
+Xv C",,0.2512
+P1034.jpg,tesseract_default,test,seen,Xyril,xn!,,0.2385
+P1035.jpg,tesseract_default,test,seen,Dexter,Daye,,0.2498
+P1036.jpg,tesseract_default,test,seen,Revocit,,,0.2285
+P1037.jpg,tesseract_default,test,seen,ostocal,,,0.282
+P1038.jpg,tesseract_default,test,seen,maxpro,pyro,,0.2339
+P1039.jpg,tesseract_default,test,seen,Algin,(pe,,0.2387
+P1040.jpg,tesseract_default,test,seen,uliv,,,0.2814
+P1041.jpg,tesseract_default,test,unseen,prolix,foly,,0.2741
+P1042.jpg,tesseract_default,test,seen,Zymet,,,0.2334
+P1043.jpg,tesseract_default,test,seen,Dexter,,,0.2184
+P1044.jpg,tesseract_default,test,unseen,Denixil,,,0.2686
+P1045.jpg,tesseract_default,test,unseen,gaviflux,(usp,,0.2208
+P1046.jpg,tesseract_default,test,seen,nameton,Nome fy,,0.2303
+P1047.jpg,tesseract_default,test,seen,don A,tty,,0.2471
+P1048.jpg,tesseract_default,test,seen,neuroxen,,,0.2642
+P1049.jpg,tesseract_default,test,seen,doxoven,,,0.2185
+P1050.jpg,tesseract_default,test,seen,Bislol,[yi,,0.2255
+P1051.jpg,tesseract_default,test,seen,Dexter,My be,,0.2892
+P1052.jpg,tesseract_default,test,seen,Escilex,ra di,,0.2375
+P1053.jpg,tesseract_default,test,unseen,Denixil,Dey,,0.2292
+P1054.jpg,tesseract_default,test,unseen,Folita 5,els,,0.2428
+P1055.jpg,tesseract_default,test,seen,Barbit,,,0.2892
+P1056.jpg,tesseract_default,test,unseen,Pregmos,ae,,0.2268
+P1057.jpg,tesseract_default,test,unseen,progest,,,0.24
+P1058.jpg,tesseract_default,test,seen,algin,"i
+
+at”",,0.231
+P1059.jpg,tesseract_default,test,seen,nexum,,,0.2384
+P1060.jpg,tesseract_default,test,seen,algin,SS,,0.236
+P1061.jpg,tesseract_default,test,seen,Asynta,Psyah,,0.2639
+P1062.jpg,tesseract_default,test,unseen,napro,,,0.2234
+P1063.jpg,tesseract_default,test,seen,neuroxen,Nearryean,,0.2429
+P1064.jpg,tesseract_default,test,seen,mig,,,0.2145
+P1065.jpg,tesseract_default,test,seen,arth,Ath,,0.2352
+P1066.jpg,tesseract_default,test,unseen,Denixil,Sool,,0.2588
+P1067.jpg,tesseract_default,test,unseen,zithrox,,,0.2505
+P1068.jpg,tesseract_default,test,seen,m-lucas,nln,,0.2226
+P1069.jpg,tesseract_default,test,seen,Cortan,,,0.2304
+P1070.jpg,tesseract_default,test,seen,Fenadin,,,0.256
+P1071.jpg,tesseract_default,test,unseen,combicid,,,0.2246
+P1072.jpg,tesseract_default,test,seen,nexum,ax Uw,,0.2258
+P1073.jpg,tesseract_default,test,unseen,Fusid,fy Sid,,0.2157
+P1074.jpg,tesseract_default,test,seen,neuroxen,Niwa),,0.2085
+P1075.jpg,tesseract_default,test,seen,Calboral,ClbonS,,0.2308
+P1076.jpg,tesseract_default,test,seen,mig,,,0.2192
+P1077.jpg,tesseract_default,test,unseen,methomol,Meh v5,,0.2238
+P1078.jpg,tesseract_default,test,unseen,Neugalin,,,0.2244
+P1079.jpg,tesseract_default,test,seen,Dexter,,,0.2164
+P1080.jpg,tesseract_default,test,unseen,Flexi,read,,0.2306
+P1081.jpg,tesseract_default,test,seen,m-lucas,,,0.2128
+P1082.jpg,tesseract_default,test,seen,arth,Ayty,,0.2781
+P1083.jpg,tesseract_default,test,seen,neuroxen,,,0.2113
+P1084.jpg,tesseract_default,test,unseen,nabumet,Ntchoeh,,0.2331
+P1085.jpg,tesseract_default,test,seen,Dexter,Dente,,0.2243
+P1086.jpg,tesseract_default,test,unseen,Denixil,Dos,,0.2288
+P1087.jpg,tesseract_default,test,seen,Dexter,Pratt,,0.2712
+P1088.jpg,tesseract_default,test,unseen,folive,,,0.2853
+P1089.jpg,tesseract_default,test,unseen,nystat,,,0.2402
+P1090.jpg,tesseract_default,test,seen,Zymef,,,0.2516
+P1091.jpg,tesseract_default,test,seen,Dexter,,,0.256
+P1092.jpg,tesseract_default,test,seen,Escilex,6p,,0.2763
+P1093.jpg,tesseract_default,test,seen,Asynta,,,0.2565
+P1094.jpg,tesseract_default,test,seen,Beklo,Bele,,0.2519
+P1095.jpg,tesseract_default,test,seen,neuroxen,,,0.2407
+P1096.jpg,tesseract_default,test,seen,Napa,lend,,0.2653
+P1097.jpg,tesseract_default,test,seen,Zimax,[leben,,0.2603
+P1098.jpg,tesseract_default,test,seen,Dexter,Durohet,,0.2351
+P1099.jpg,tesseract_default,test,unseen,Denixil,"""",,0.252
+P1100.jpg,tesseract_default,test,seen,mig,,,0.2372
+P1101.jpg,tesseract_default,test,unseen,Folzin,ww) fel,,0.2828
+P1102.jpg,tesseract_default,test,seen,Calboral,Oalboral,,0.2713
+P1103.jpg,tesseract_default,test,seen,Nexe Mups,Num!,,0.3073
+P1104.jpg,tesseract_default,test,seen,Neuro B,Nusyy-y,,0.3097
+P1105.jpg,tesseract_default,test,seen,Napa,Nuh,,0.2663
+P1106.jpg,tesseract_default,test,seen,Zimax,,,0.2776
+P1107.jpg,tesseract_default,test,seen,Montelon,,,0.2264
+P1108.jpg,tesseract_default,test,unseen,Revital,Lesa,,0.2634
+P1109.jpg,tesseract_default,test,unseen,gestrenol,,,0.2325
+P1110.jpg,tesseract_default,test,seen,maxrin,Map,,0.2469
+P1111.jpg,tesseract_default,test,unseen,Bislol 5,(sie f,,0.2166
+P1112.jpg,tesseract_default,test,seen,neurolin,,,0.2551
+P1113.jpg,tesseract_default,test,seen,neuroxen,Nw,,0.2503
+P1114.jpg,tesseract_default,test,unseen,Denixil,win! af,,0.2804
+P1115.jpg,tesseract_default,test,unseen,Lubilax,Ile 4,,0.2513
